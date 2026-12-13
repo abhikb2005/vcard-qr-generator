@@ -356,3 +356,13 @@
 | privacy first vcard generator vs cloud apps | privacy-first-vcard-generator-vs-cloud-apps | Cluster C: Tech Comparisons | Why running a client-side static HTML vCard generator prevents third-party data harvesting | [ ] |
 | open source vcard qr generator vs saas | open-source-vcard-qr-generator-vs-saas | Cluster C: Tech Comparisons | Cost-benefit analysis of avoiding monthly subscription fees for basic contact sharing tools | [ ] |
 | vcard qr code vcf file structure explained | vcard-qr-code-vcf-file-structure-explained | Cluster C: Tech Comparisons | Technical deep dive into vCard versions (v2.1 vs v3.0 vs v4.0) and QR code data capacity limits | [ ] |
+| vCard QR codes for financial advisors | vcard-qr-code-for-financial-advisors | Cluster A: Professions | Compliance requirements for sharing SEC-regulated advisor contact info via static print. | [ ] |
+| digital business cards for real estate agents in miami | vcard-qr-code-for-miami-real-agents | Cluster A: Professions | Solving high-humidity paper card degradation and fast-paced open house networking. | [ ] |
+| vCard QR codes for independent insurance agents | vcard-qr-code-for-insurance-agents | Cluster A: Professions | Embedding policyholder portal links alongside direct agent mobile contact info. | [ ] |
+| vCard QR codes for traveling notary publics | vcard-qr-code-for-notary-public | Cluster A: Professions | Placing scannable mobile contacts on car decals, stamp certificates, and signboards. | [ ] |
+| vCard QR codes for commercial contractors | vcard-qr-code-for-contractors | Cluster A: Professions | Job-site marketing on yard signs and equipment trailers to capture subcontractor leads. | [ ] |
+| networking at tech startup meetups with qr codes | qr-code-networking-at-tech-meetups | Cluster B: B2B Use Cases | Exchanging friction-free contact data without app downloads in fast-paced pitch settings. | [ ] |
+| embedding vCard QR codes in corporate email signatures | vcard-qr-code-email-signatures | Cluster B: B2B Use Cases | Helping desktop email recipients instantly sync sender contacts to mobile address books. | [ ] |
+| digital business cards for multi-location franchise owners | vcard-qr-code-for-franchises | Cluster B: B2B Use Cases | Standardizing employee contact distribution across hundreds of localized franchise outlets. | [ ] |
+| Beaconstac vs vCard QR Code Generator | beaconstac-alternative | Cluster C: Tech Comparisons | Cost-benefit comparison for solo entrepreneurs avoiding heavy enterprise SaaS pricing tiers. | [ ] |
+| QRCode Monkey vs vCard QR Code Generator | qrcode-monkey-alternative | Cluster C: Tech Comparisons | Contrasting static vCard creation speed, privacy policies, and ad-free export capabilities. | [ ] |
