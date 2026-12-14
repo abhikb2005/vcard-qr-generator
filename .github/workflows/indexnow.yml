@@ -1,0 +1,50 @@
+name: IndexNow Submission
+
+on:
+  workflow_dispatch:
+    inputs:
+      filter:
+        description: "Only submit sitemap URLs whose path contains this text (e.g. /p/). Leave empty to submit the whole sitemap."
+        required: false
+        default: "/p/"
+        type: string
+      dry_run:
+        description: "List the matching URLs without sending them to IndexNow."
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      # The script uses only the standard library, so there is nothing to install.
+      - name: Submit sitemap URLs to IndexNow
+        env:
+          FILTER: ${{ inputs.filter }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          args=(--filter "$FILTER")
+          if [[ "$DRY_RUN" == "true" ]]; then
+            args+=(--dry-run)
+          fi
+          python scripts/submit_indexnow.py "${args[@]}"
+
+      - name: Explain the result
+        if: ${{ inputs.dry_run == false }}
+        run: |
+          echo "HTTP 200 or 202 means IndexNow accepted the batch."
+          echo "It does not mean the pages are indexed, and it does not notify Google."
