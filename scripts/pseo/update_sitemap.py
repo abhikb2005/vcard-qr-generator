@@ -207,7 +207,7 @@ def _write_sitemap(posts: List[Post]) -> None:
             if loc in seen:
                 return
             seen.add(loc)
-            _add_url(urlset, loc, existing_lastmods.get(loc) or file_lastmod_iso(path))
+            _add_url(urlset, loc, existing_lastmods.get(loc) or _git_last_commit_iso(path))
         except Exception as exc:
             logging.warning("Skipping sitemap path %s: %s", path, exc)
 
@@ -220,8 +220,11 @@ def _write_sitemap(posts: List[Post]) -> None:
     include(ROOT / "dynamic-qr-code-generator.html")
     include(ROOT / "bulk-qr-code.html")
 
-    for slug in ["sales-representative-new-york", "real-estate-agent-los-angeles"]:
-        include(ROOT / "p" / slug / "index.html")
+    # Profession + city pages: include the hub and every generated page.
+    p_root = ROOT / "p"
+    include(p_root / "index.html")
+    for page in sorted(p_root.glob("*/index.html")):
+        include(page)
 
     blogs_index = ROOT / "blogs" / "index.html"
     if blogs_index.exists():
