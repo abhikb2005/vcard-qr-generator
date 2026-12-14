@@ -1,4 +1,4 @@
-            """Write a static, crawlable list of blog posts into the blog hub page.
+"""Write a static, crawlable list of blog posts into the blog hub page.
 
 `blogs/index.html` builds its cards in JavaScript from `blog_index.json`, so the
 page has no static links to the posts without JavaScript. Search engines and
