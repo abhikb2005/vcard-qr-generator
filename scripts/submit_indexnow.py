@@ -13,7 +13,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 
-HOST = "vcardqrcodegenerator.com"
+HOST = "www.vcardqrcodegenerator.com"
 KEY = "a15ee629f3a7f1dce0f201154fb3a6cd"
 KEY_LOCATION = f"https://{HOST}/{KEY}.txt"
 SITEMAP = Path(__file__).resolve().parents[1] / "sitemap.xml"
@@ -55,9 +55,14 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--limit", type=int, default=10000)
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument(
+        "--filter",
+        default="",
+        help="Only submit URLs whose path contains this text, e.g. /p/",
+    )
     args = parser.parse_args()
 
-    urls = sitemap_urls()[: args.limit]
+    urls = [url for url in sitemap_urls() if args.filter in url][: args.limit]
     print(f"Found {len(urls)} URLs for host {HOST}.")
     print(f"Key location: {KEY_LOCATION}")
     if args.dry_run:
