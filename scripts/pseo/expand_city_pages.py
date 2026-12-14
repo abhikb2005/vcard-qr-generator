@@ -92,7 +92,7 @@ def build_section(slug, profession, city_key, city, pro):
     cards_html = "\n".join(
         f'''          <div class="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm">
             <h3 class="text-lg font-bold text-gray-900">{esc(title)}</h3>
-            <p class="mt-2 text-gray-600">{esc(body)}</p>
+            <p class="mt-4 text-gray-600">{esc(body)}</p>
           </div>'''
         for title, body in scenarios
     )
@@ -104,7 +104,7 @@ def build_section(slug, profession, city_key, city, pro):
     )
 
     return f'''{MARK_START}
-<div class="py-16 bg-white border-t border-gray-100">
+<div class="py-20 bg-white border-t border-gray-100">
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
     <h2 class="text-3xl font-bold text-gray-900">Why {esc(pro['plural'])} in {esc(city['name'])} use a vCard QR code</h2>
     <p class="mt-4 text-gray-600">{esc(lead)}</p>
@@ -112,33 +112,33 @@ def build_section(slug, profession, city_key, city, pro):
   </div>
 </div>
 
-<div class="py-16 bg-gray-50">
-  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="py-20 bg-gray-50">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
     <h2 class="text-3xl font-bold text-gray-900">Three ways {esc(pro['plural'])} in {esc(city['name'])} use the code</h2>
-    <div class="grid md:grid-cols-3 gap-6 mt-10">
+    <div class="grid md:grid-cols-3 gap-6 mt-6">
 {cards_html}
     </div>
   </div>
 </div>
 
-<div class="py-16 bg-white border-t border-gray-100">
+<div class="py-20 bg-white border-t border-gray-100">
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
     <h2 class="text-3xl font-bold text-gray-900">Where it helps around {esc(city['name'])}</h2>
-    <ul class="mt-6 space-y-4 text-gray-600 list-disc pl-6">
+    <ul class="mt-6 space-y-4 text-gray-600">
 {areas_html}
     </ul>
-    <h2 class="text-3xl font-bold text-gray-900 mt-16">From contact details to a working code</h2>
+    <h2 class="text-3xl font-bold text-gray-900 mt-6">From contact details to a working code</h2>
     <ol class="mt-6 space-y-4">
 {steps_html}
     </ol>
-    <p class="mt-8 text-gray-600">Static codes carry the details you enter, so a printed card cannot update itself. If your number or address may change, read our guide on <a class="text-indigo-600 hover:underline" href="/dynamic-qr-code-generator.html">dynamic QR codes</a>, or check every printed copy with our <a class="text-indigo-600 hover:underline" href="/vcard-qr-checker.html">free QR code reader and checker</a>.</p>
+    <p class="mt-4 text-gray-600">Static codes carry the details you enter, so a printed card cannot update itself. If your number or address may change, read our guide on <a class="text-indigo-600 hover:underline" href="/dynamic-qr-code-generator.html">dynamic QR codes</a>, or check every printed copy with our <a class="text-indigo-600 hover:underline" href="/vcard-qr-checker.html">free QR code reader and checker</a>.</p>
   </div>
 </div>
 
-<div class="py-16 bg-gray-50">
+<div class="py-20 bg-gray-50">
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
     <h2 class="text-3xl font-bold text-gray-900">Related pages for {esc(pro['plural'])}</h2>
-    <div class="mt-6 grid sm:grid-cols-2 gap-3 text-sm">
+    <div class="mt-6 grid md:grid-cols-2 gap-4 text-sm">
 {links_html}
     </div>
   </div>
