@@ -1,0 +1,42 @@
+name: Vendor jsQR Decoder
+
+# The checker page reads QR codes in the browser with jsQR. The library is
+# served from this site (not a CDN) so the page keeps working offline and the
+# upload never leaves the device. This job downloads the pinned release once
+# and commits it. Run it by hand after a version bump.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vendor-jsqr-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  vendor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download jsQR 1.4.0
+        run: |
+          curl -fsSL https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js -o jsqr.min.js
+          echo "32214c74ee92d37de6d88276987690d996ce757668e82ca1709dba5e0be9fcce  jsqr.min.js" | sha256sum -c -
+
+      - name: Test the checker page
+        run: node --test tests/checker-page.test.cjs
+
+      - name: Commit and push the decoder
+        run: |
+          if [[ -n "$(git status --porcelain jsqr.min.js)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add jsqr.min.js
+            git commit -m "chore(site): vendor jsQR decoder for the checker page [skip ci]"
+            git push
+          else
+            echo "jsqr.min.js is already current."
+          fi
