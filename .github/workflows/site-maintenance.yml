@@ -32,8 +32,11 @@ jobs:
       - name: Add static blog hub links
         run: python scripts/pseo/build_blog_link_list.py
 
-      - name: Verify canonical hosts and blog hub links
-        run: node --test tests/sitemap-canonical.test.cjs tests/blog-hub-links.test.cjs
+      - name: Add related post links
+        run: python scripts/pseo/build_related_posts.py
+
+      - name: Verify canonical hosts and internal links
+        run: node --test tests/sitemap-canonical.test.cjs tests/blog-hub-links.test.cjs tests/blog-related-posts.test.cjs
         
       - name: Commit and push changes
         run: |
