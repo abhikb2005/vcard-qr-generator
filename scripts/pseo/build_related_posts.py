@@ -73,6 +73,9 @@ def render_block(post: dict, posts: list[dict]) -> str:
             '    <ul style="list-style:disc;padding-left:1.5rem;line-height:1.9;">',
             *rows,
             "    </ul>",
+            '    <p style="margin:1rem 0 0;font-size:0.9rem;">Not sure your code works? '
+            '<a href="/vcard-qr-checker.html" style="color:#4f46e5;text-decoration:underline;">'
+            "Run the free vCard QR code checker</a>.</p>",
             "  </section>",
             END,
         ]

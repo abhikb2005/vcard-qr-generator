@@ -186,7 +186,6 @@ def _add_url(urlset: Element, loc: str, lastmod_iso: str):
     el = SubElement(urlset, "url")
     SubElement(el, "loc").text = loc
     SubElement(el, "lastmod").text = lastmod_iso
-
 def _write_sitemap(posts: List[Post]) -> None:
     urlset = Element("urlset")
     urlset.set("xmlns", "http://www.sitemaps.org/schemas/sitemap/0.9")
@@ -219,6 +218,7 @@ def _write_sitemap(posts: List[Post]) -> None:
     include(ROOT / "qr-code-with-logo.html")
     include(ROOT / "dynamic-qr-code-generator.html")
     include(ROOT / "bulk-qr-code.html")
+    include(ROOT / "vcard-qr-checker.html")
 
     # Profession + city pages: include the hub and every generated page.
     p_root = ROOT / "p"
