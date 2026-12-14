@@ -1,4 +1,4 @@
-"""Write a static, crawlable list of blog posts into the blog hub page.
+            """Write a static, crawlable list of blog posts into the blog hub page.
 
 `blogs/index.html` builds its cards in JavaScript from `blog_index.json`, so the
 page has no static links to the posts without JavaScript. Search engines and
@@ -31,7 +31,7 @@ def post_links(posts: list[dict]) -> list[tuple[str, str]]:
         if url.startswith("https://vcardqrcodegenerator.com/"):
             url = url[len("https://vcardqrcodegenerator.com"):]
         title = post.get("title") or post.get("slug", "").replace("-", " ")
-        entries.append((url, html.escape(title, quote=False)))
+        entries.append((url, html.escape(html.unescape(title), quote=False)))
     return entries
 
 
