@@ -1,0 +1,1666 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "vCard QR Code Generator Blog",
+  "home_page_url": "https://www.vcardqrcodegenerator.com/blogs/",
+  "feed_url": "https://www.vcardqrcodegenerator.com/feed.json",
+  "description": "Guides about vCard QR codes, contactless networking and digital business cards.",
+  "language": "en-US",
+  "authors": [
+    {
+      "name": "vCard QR Code Generator",
+      "url": "https://www.vcardqrcodegenerator.com/"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/free-vcard-qr-code-generator-no-expiration/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/free-vcard-qr-code-generator-no-expiration/",
+      "title": "Free vCard QR Code Generator With No Expiration (2026)",
+      "summary": "Make a free vCard QR code that never expires. No signup, no watermark. Learn why some free QR codes stop working and how to check yours.",
+      "content_text": "Make a free vCard QR code that never expires. No signup, no watermark. Learn why some free QR codes stop working and how to check yours.",
+      "date_published": "2026-12-14T00:00:00Z",
+      "date_modified": "2026-12-14T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/generate-bulk-vcard-qr-codes-from-excel/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/generate-bulk-vcard-qr-codes-from-excel/",
+      "title": "Bulk QR Code Generator From Excel: Free vCard CSV Guide (2026)",
+      "summary": "Convert an Excel contact list to CSV, then generate bulk vCard QR codes for your team or event. Includes columns, export steps, and print checks.",
+      "content_text": "Convert an Excel contact list to CSV, then generate bulk vCard QR codes for your team or event. Includes columns, export steps, and print checks.",
+      "date_published": "2026-07-27T00:00:00Z",
+      "date_modified": "2026-07-27T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/bulk-vcard-qr-codes-from-csv/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/bulk-vcard-qr-codes-from-csv/",
+      "title": "Bulk QR Code Generator From CSV: Free vCard Guide (2026)",
+      "summary": "Create bulk vCard QR codes from a CSV file for a team, event, or organization. Prepare columns, map contact details, and download a ZIP of QR codes free.",
+      "content_text": "Create bulk vCard QR codes from a CSV file for a team, event, or organization. Prepare columns, map contact details, and download a ZIP of QR codes free.",
+      "date_published": "2026-07-27T00:00:00Z",
+      "date_modified": "2026-07-27T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-for-clinics/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-for-clinics/",
+      "title": "Dynamic QR Code for Clinics: Appointment Links and Patient Instructions (2026)",
+      "summary": "Use dynamic QR codes for clinic appointment cards, intake forms, directions, preparation instructions, and approved follow-up pages.",
+      "content_text": "Use dynamic QR codes for clinic appointment cards, intake forms, directions, preparation instructions, and approved follow-up pages.",
+      "date_published": "2026-06-10T00:00:00Z",
+      "date_modified": "2026-06-10T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-for-salon/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-for-salon/",
+      "title": "Dynamic QR Code for Salons: Booking Links, Menus, and Reviews (2026)",
+      "summary": "Learn how salons can use dynamic QR codes for booking pages, service menus, appointment cards, reviews, and local promotions.",
+      "content_text": "Learn how salons can use dynamic QR codes for booking pages, service menus, appointment cards, reviews, and local promotions.",
+      "date_published": "2026-06-09T00:00:00Z",
+      "date_modified": "2026-06-09T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-for-repair-business/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-for-repair-business/",
+      "title": "Dynamic QR Code for Repair Businesses: Service Calls and Follow-Up (2026)",
+      "summary": "Use dynamic QR codes on invoices, appointment cards, vehicles, and service reminders for booking, support, and repeat work.",
+      "content_text": "Use dynamic QR codes on invoices, appointment cards, vehicles, and service reminders for booking, support, and repeat work.",
+      "date_published": "2026-06-08T00:00:00Z",
+      "date_modified": "2026-06-08T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-for-service-business/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-for-service-business/",
+      "title": "Dynamic QR Code for Service Businesses: Bookings, Reviews, and Follow-Up (2026)",
+      "summary": "Use dynamic QR codes for service business appointment cards, invoices, vehicles, flyers, reviews, and repeat bookings.",
+      "content_text": "Use dynamic QR codes for service business appointment cards, invoices, vehicles, flyers, reviews, and repeat bookings.",
+      "date_published": "2026-06-07T00:00:00Z",
+      "date_modified": "2026-06-07T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-for-appointment-cards/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-for-appointment-cards/",
+      "title": "Dynamic QR Code for Appointment Cards: Booking Links That Can Change (2026)",
+      "summary": "Learn how dynamic QR codes help appointment cards stay useful for booking links, rescheduling pages, contact details, reminders, and local service follow-up.",
+      "content_text": "Learn how dynamic QR codes help appointment cards stay useful for booking links, rescheduling pages, contact details, reminders, and local service follow-up.",
+      "date_published": "2026-06-06T00:00:00Z",
+      "date_modified": "2026-06-06T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-for-real-estate-sign/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-for-real-estate-sign/",
+      "title": "Dynamic QR Code for Real Estate Signs (2026)",
+      "summary": "Use dynamic QR codes on real estate signs and flyers to route visitors to updated property pages, contact cards, and booking links.",
+      "content_text": "Use dynamic QR codes on real estate signs and flyers to route visitors to updated property pages, contact cards, and booking links.",
+      "date_published": "2026-06-05T00:00:00Z",
+      "date_modified": "2026-06-05T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-for-restaurant-menu/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-for-restaurant-menu/",
+      "title": "Dynamic QR Code for Restaurant Menus (2026)",
+      "summary": "Learn when restaurant menus and table tents should use dynamic QR codes for editable menu links and scan visibility.",
+      "content_text": "Learn when restaurant menus and table tents should use dynamic QR codes for editable menu links and scan visibility.",
+      "date_published": "2026-06-04T00:00:00Z",
+      "date_modified": "2026-06-04T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-for-local-business/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-for-local-business/",
+      "title": "Dynamic QR Code for Local Business Marketing (2026)",
+      "summary": "Use dynamic QR codes for local flyers, signs, menus, appointment cards, and printed campaigns that may need updates.",
+      "content_text": "Use dynamic QR codes for local flyers, signs, menus, appointment cards, and printed campaigns that may need updates.",
+      "date_published": "2026-06-03T00:00:00Z",
+      "date_modified": "2026-06-03T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/editable-qr-code-for-marketing-campaign/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/editable-qr-code-for-marketing-campaign/",
+      "title": "Editable QR Code for Marketing Campaigns (2026)",
+      "summary": "Learn when marketing campaigns need editable QR codes, scan analytics, and separate printed-asset tracking.",
+      "content_text": "Learn when marketing campaigns need editable QR codes, scan analytics, and separate printed-asset tracking.",
+      "date_published": "2026-06-02T00:00:00Z",
+      "date_modified": "2026-06-02T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-for-small-business/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-for-small-business/",
+      "title": "Dynamic QR Code for Small Business: When Editability Is Worth It (2026)",
+      "summary": "Learn when small businesses should use dynamic QR codes for business cards, flyers, menus, packaging, events, and local campaigns.",
+      "content_text": "Learn when small businesses should use dynamic QR codes for business cards, flyers, menus, packaging, events, and local campaigns.",
+      "date_published": "2026-06-01T00:00:00Z",
+      "date_modified": "2026-06-01T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-code-analytics/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-code-analytics/",
+      "title": "QR Code Analytics: The Practical Metrics That Matter (2026)",
+      "summary": "A practical guide to QR code analytics for scans, campaigns, printed assets, and post-scan actions.",
+      "content_text": "A practical guide to QR code analytics for scans, campaigns, printed assets, and post-scan actions.",
+      "date_published": "2026-05-27T00:00:00Z",
+      "date_modified": "2026-05-27T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-code-for-product-packaging/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-code-for-product-packaging/",
+      "title": "QR Code for Product Packaging: Support, Warranty, and Reorders (2026)",
+      "summary": "Learn how QR codes on packaging can point customers to support, warranty registration, instructions, and reorder links.",
+      "content_text": "Learn how QR codes on packaging can point customers to support, warranty registration, instructions, and reorder links.",
+      "date_published": "2026-05-26T00:00:00Z",
+      "date_modified": "2026-05-26T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-analytics/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-analytics/",
+      "title": "Dynamic QR Code Analytics for Printed Marketing (2026)",
+      "summary": "Learn how dynamic QR code analytics help measure scans, compare printed assets, and improve offline-to-online campaigns.",
+      "content_text": "Learn how dynamic QR code analytics help measure scans, compare printed assets, and improve offline-to-online campaigns.",
+      "date_published": "2026-05-25T00:00:00Z",
+      "date_modified": "2026-05-25T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-code-for-trade-show-booth/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-code-for-trade-show-booth/",
+      "title": "QR Code for Trade Show Booths: Capture Interest Without Friction (2026)",
+      "summary": "Use QR codes on trade-show booths, handouts, badges, and slides to route visitors to contact cards, demos, and follow-up actions.",
+      "content_text": "Use QR codes on trade-show booths, handouts, badges, and slides to route visitors to contact cards, demos, and follow-up actions.",
+      "date_published": "2026-05-24T00:00:00Z",
+      "date_modified": "2026-05-24T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-code-for-print-advertising/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-code-for-print-advertising/",
+      "title": "QR Code for Print Advertising: Make Offline Campaigns Measurable (2026)",
+      "summary": "Learn how to use QR codes in print ads to connect offline attention to landing pages, contact saves, bookings, and campaign measurement.",
+      "content_text": "Learn how to use QR codes in print ads to connect offline attention to landing pages, contact saves, bookings, and campaign measurement.",
+      "date_published": "2026-05-23T00:00:00Z",
+      "date_modified": "2026-05-23T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/business-card-qr-code-tracking/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/business-card-qr-code-tracking/",
+      "title": "Business Card QR Code Tracking: What It Can Tell You (2026)",
+      "summary": "Understand how dynamic QR codes can measure business-card scans and when a simple static vCard QR code is still the better fit.",
+      "content_text": "Understand how dynamic QR codes can measure business-card scans and when a simple static vCard QR code is still the better fit.",
+      "date_published": "2026-05-22T00:00:00Z",
+      "date_modified": "2026-05-22T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/trackable-qr-code/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/trackable-qr-code/",
+      "title": "Trackable QR Code: What You Can Measure and What You Cannot (2026)",
+      "summary": "Understand what trackable QR codes can report, what they cannot prove, and how to set up cleaner offline marketing measurement.",
+      "content_text": "Understand what trackable QR codes can report, what they cannot prove, and how to set up cleaner offline marketing measurement.",
+      "date_published": "2026-05-21T00:00:00Z",
+      "date_modified": "2026-05-21T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-code-lead-generation/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-code-lead-generation/",
+      "title": "QR Code Lead Generation for Offline Marketing (2026)",
+      "summary": "Turn business cards, flyers, signs, and event materials into measurable lead-generation paths with focused QR code campaigns.",
+      "content_text": "Turn business cards, flyers, signs, and event materials into measurable lead-generation paths with focused QR code campaigns.",
+      "date_published": "2026-05-20T00:00:00Z",
+      "date_modified": "2026-05-20T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/event-qr-code-tracking/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/event-qr-code-tracking/",
+      "title": "Event QR Code Tracking for Badges, Booths, and Follow-Up (2026)",
+      "summary": "Learn how to use dynamic QR codes at events to measure scans, route attendees to the right action, and improve follow-up.",
+      "content_text": "Learn how to use dynamic QR codes at events to measure scans, route attendees to the right action, and improve follow-up.",
+      "date_published": "2026-05-19T00:00:00Z",
+      "date_modified": "2026-05-19T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-code-campaign-tracking/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-code-campaign-tracking/",
+      "title": "QR Code Campaign Tracking: A Simple Framework (2026)",
+      "summary": "A practical framework for tracking QR code campaigns across print assets, events, business cards, and local marketing.",
+      "content_text": "A practical framework for tracking QR code campaigns across print assets, events, business cards, and local marketing.",
+      "date_published": "2026-05-18T00:00:00Z",
+      "date_modified": "2026-05-18T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-code-for-flyers/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-code-for-flyers/",
+      "title": "QR Code for Flyers: How to Make Print Campaigns Measurable (2026)",
+      "summary": "Use QR codes on flyers to connect print attention to a focused mobile action, track scans, and avoid stale campaign links.",
+      "content_text": "Use QR codes on flyers to connect print attention to a focused mobile action, track scans, and avoid stale campaign links.",
+      "date_published": "2026-05-17T00:00:00Z",
+      "date_modified": "2026-05-17T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-for-business-cards/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-for-business-cards/",
+      "title": "Dynamic QR Code for Business Cards: When Editability Matters (2026)",
+      "summary": "Learn when a dynamic QR code is worth using on business cards and when a free static vCard QR code is enough.",
+      "content_text": "Learn when a dynamic QR code is worth using on business cards and when a free static vCard QR code is enough.",
+      "date_published": "2026-05-16T00:00:00Z",
+      "date_modified": "2026-05-16T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-code-tracking-offline-marketing/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-code-tracking-offline-marketing/",
+      "title": "QR Code Tracking for Offline Marketing (2026 Guide)",
+      "summary": "Learn how QR code tracking helps measure flyers, business cards, signs, packaging, and offline campaigns without overcomplicating your marketing setup.",
+      "content_text": "Learn how QR code tracking helps measure flyers, business cards, signs, packaging, and offline campaigns without overcomplicating your marketing setup.",
+      "date_published": "2026-05-15T00:00:00Z",
+      "date_modified": "2026-05-15T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/reusable-qr-code/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/reusable-qr-code/",
+      "title": "Reusable QR Code: One Code, Many Future Updates (2026)",
+      "summary": "Reusable QR codes let you keep the same printed code while updating the destination behind it.",
+      "content_text": "Reusable QR codes let you keep the same printed code while updating the destination behind it.",
+      "date_published": "2026-05-09T00:00:00Z",
+      "date_modified": "2026-05-09T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/change-qr-code-after-printing/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/change-qr-code-after-printing/",
+      "title": "How to Change a QR Code After Printing (2026)",
+      "summary": "Learn when you can change a QR code after printing, when you cannot, and how dynamic QR codes protect business cards, flyers, signs, menus, and campaigns.",
+      "content_text": "Learn when you can change a QR code after printing, when you cannot, and how dynamic QR codes protect business cards, flyers, signs, menus, and campaigns.",
+      "date_published": "2026-05-08T00:00:00Z",
+      "date_modified": "2026-05-08T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-generator/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/dynamic-qr-code-generator/",
+      "title": "Dynamic QR Code Generator: Editable QR Codes for Business (2026)",
+      "summary": "Learn how a dynamic QR code generator works, when editable QR codes are worth using, and how businesses can avoid reprinting cards, flyers, signs, and campaigns.",
+      "content_text": "Learn how a dynamic QR code generator works, when editable QR codes are worth using, and how businesses can avoid reprinting cards, flyers, signs, and campaigns.",
+      "date_published": "2026-05-07T00:00:00Z",
+      "date_modified": "2026-05-07T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/dynamic-vcard-qr-code/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/dynamic-vcard-qr-code/",
+      "title": "Dynamic vCard QR Code: Update Contact Details Without Reprinting (2026)",
+      "summary": "Learn when to use a dynamic vCard QR code, how it differs from a static vCard QR code, and how editable contact QR codes help business cards, teams, and events.",
+      "content_text": "Learn when to use a dynamic vCard QR code, how it differs from a static vCard QR code, and how editable contact QR codes help business cards, teams, and events.",
+      "date_published": "2026-05-06T00:00:00Z",
+      "date_modified": "2026-05-06T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/editable-vcard-qr-code/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/editable-vcard-qr-code/",
+      "title": "Editable vCard QR Code: When You Need Dynamic Contact Updates (2026)",
+      "summary": "Editable vCard QR codes let you update contact details after printing. Learn when dynamic contact QR codes are worth using.",
+      "content_text": "Editable vCard QR codes let you update contact details after printing. Learn when dynamic contact QR codes are worth using.",
+      "date_published": "2026-05-05T00:00:00Z",
+      "date_modified": "2026-05-05T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/what-qr-code-type-for-vcard-with-updates/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/what-qr-code-type-for-vcard-with-updates/",
+      "title": "What QR Code Type Should You Use for a vCard With Updates? (2026)",
+      "summary": "If your vCard details may change after printing, learn whether a static vCard QR code or dynamic vCard QR code is the better fit for business cards.",
+      "content_text": "If your vCard details may change after printing, learn whether a static vCard QR code or dynamic vCard QR code is the better fit for business cards.",
+      "date_published": "2026-05-04T00:00:00Z",
+      "date_modified": "2026-05-04T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/editable-qr-code/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/editable-qr-code/",
+      "title": "Editable QR Code: Change a QR Code After Printing (2026 Guide)",
+      "summary": "Need an editable QR code? Learn how dynamic QR codes let you change the destination after printing, when to use them, and how to create one for vCards and business cards.",
+      "content_text": "Need an editable QR code? Learn how dynamic QR codes let you change the destination after printing, when to use them, and how to create one for vCards and business cards.",
+      "date_published": "2026-05-04T00:00:00Z",
+      "date_modified": "2026-05-04T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/unitag-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/unitag-alternative/",
+      "title": "Best Unitag Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a Unitag alternative for vCard QR codes? Our free generator creates permanent contact codes with no subscription, no scan limits, and complete privacy.",
+      "content_text": "Looking for a Unitag alternative for vCard QR codes? Our free generator creates permanent contact codes with no subscription, no scan limits, and complete privacy.",
+      "date_published": "2026-04-07T00:00:00Z",
+      "date_modified": "2026-04-07T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qrcodechimp-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qrcodechimp-alternative/",
+      "title": "Best QRCodeChimp Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a QRCodeChimp alternative? Our free vCard QR code generator creates permanent contact codes with no subscription, no scan limits, and complete privacy.",
+      "content_text": "Looking for a QRCodeChimp alternative? Our free vCard QR code generator creates permanent contact codes with no subscription, no scan limits, and complete privacy.",
+      "date_published": "2026-04-05T00:00:00Z",
+      "date_modified": "2026-04-05T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/popl-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/popl-alternative/",
+      "title": "Best Popl Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a Popl alternative for vCard QR codes? Our free generator creates permanent contact codes with no subscription, no app required, and complete privacy.",
+      "content_text": "Looking for a Popl alternative for vCard QR codes? Our free generator creates permanent contact codes with no subscription, no app required, and complete privacy.",
+      "date_published": "2026-04-05T00:00:00Z",
+      "date_modified": "2026-04-05T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/me-qr-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/me-qr-alternative/",
+      "title": "Best ME-QR Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for an ME-QR alternative for vCard QR codes? Our free generator creates permanent contact codes with no ads on scanned codes, no signup required, and complete privacy.",
+      "content_text": "Looking for an ME-QR alternative for vCard QR codes? Our free generator creates permanent contact codes with no ads on scanned codes, no signup required, and complete privacy.",
+      "date_published": "2026-04-05T00:00:00Z",
+      "date_modified": "2026-04-05T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/freeqrcode-fr-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/freeqrcode-fr-alternative/",
+      "title": "Best freeqrcode.fr Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a freeqrcode.fr alternative for vCard QR codes? Our free English-language generator offers full vCard customization, logo embedding, bulk CSV upload, and complete privacy.",
+      "content_text": "Looking for a freeqrcode.fr alternative for vCard QR codes? Our free English-language generator offers full vCard customization, logo embedding, bulk CSV upload, and complete privacy.",
+      "date_published": "2026-04-01T00:00:00Z",
+      "date_modified": "2026-04-01T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qroq-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qroq-alternative/",
+      "title": "Best Qroq Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a Qroq alternative for vCard QR codes? Our free generator creates permanent contact codes with no monthly subscription, no scan limits, and complete privacy.",
+      "content_text": "Looking for a Qroq alternative for vCard QR codes? Our free generator creates permanent contact codes with no monthly subscription, no scan limits, and complete privacy.",
+      "date_published": "2026-03-31T00:00:00Z",
+      "date_modified": "2026-03-31T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/scantrust-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/scantrust-alternative/",
+      "title": "Best Scantrust Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a Scantrust alternative for vCard QR codes? Our free generator creates permanent contact codes with no enterprise contracts, no monthly fees, and complete privacy.",
+      "content_text": "Looking for a Scantrust alternative for vCard QR codes? Our free generator creates permanent contact codes with no enterprise contracts, no monthly fees, and complete privacy.",
+      "date_published": "2026-03-30T00:00:00Z",
+      "date_modified": "2026-03-30T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/bitly-qr-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/bitly-qr-alternative/",
+      "title": "Best Bitly QR Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a Bitly QR alternative? Our free vCard QR code generator creates permanent contact codes with no monthly limits, no interstitial ads, and complete privacy.",
+      "content_text": "Looking for a Bitly QR alternative? Our free vCard QR code generator creates permanent contact codes with no monthly limits, no interstitial ads, and complete privacy.",
+      "date_published": "2026-03-29T00:00:00Z",
+      "date_modified": "2026-03-29T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-code-io-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-code-io-alternative/",
+      "title": "Best QR-Code.io Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a QR-Code.io alternative? Our free vCard QR code generator creates permanent contact codes with no subscription, no server dependency, and complete privacy.",
+      "content_text": "Looking for a QR-Code.io alternative? Our free vCard QR code generator creates permanent contact codes with no subscription, no server dependency, and complete privacy.",
+      "date_published": "2026-03-28T00:00:00Z",
+      "date_modified": "2026-03-28T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qrcode-monkey-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qrcode-monkey-alternative/",
+      "title": "Best QRCode Monkey Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a QRCode Monkey alternative? Our free vCard QR code generator creates permanent contact codes with no server caching, no ads cluttering the interface, and complete privacy.",
+      "content_text": "Looking for a QRCode Monkey alternative? Our free vCard QR code generator creates permanent contact codes with no server caching, no ads cluttering the interface, and complete privacy.",
+      "date_published": "2026-03-27T00:00:00Z",
+      "date_modified": "2026-03-27T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/v1ce-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/v1ce-alternative/",
+      "title": "Best V1CE Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a V1CE alternative? Our free vCard QR code generator creates permanent contact codes with no NFC card purchase, no monthly subscription, and complete privacy.",
+      "content_text": "Looking for a V1CE alternative? Our free vCard QR code generator creates permanent contact codes with no NFC card purchase, no monthly subscription, and complete privacy.",
+      "date_published": "2026-03-26T00:00:00Z",
+      "date_modified": "2026-03-26T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/viralqr-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/viralqr-alternative/",
+      "title": "Best ViralQR Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a ViralQR alternative? Our free vCard QR code generator creates permanent contact codes with no surprise renewals, no scan tracking, and complete privacy.",
+      "content_text": "Looking for a ViralQR alternative? Our free vCard QR code generator creates permanent contact codes with no surprise renewals, no scan tracking, and complete privacy.",
+      "date_published": "2026-03-25T00:00:00Z",
+      "date_modified": "2026-03-25T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/flowcode-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/flowcode-alternative/",
+      "title": "Best Flowcode Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a Flowcode alternative? Our free vCard QR code generator creates permanent contact codes with no subscription, no seat limits, and complete privacy.",
+      "content_text": "Looking for a Flowcode alternative? Our free vCard QR code generator creates permanent contact codes with no subscription, no seat limits, and complete privacy.",
+      "date_published": "2026-03-24T00:00:00Z",
+      "date_modified": "2026-03-24T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/trueqrcode-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/trueqrcode-alternative/",
+      "title": "Best Trueqrcode Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a Trueqrcode alternative? Our free vCard QR code generator creates professional contact codes with no subscription, no scan limits, and no expiring QR codes.",
+      "content_text": "Looking for a Trueqrcode alternative? Our free vCard QR code generator creates professional contact codes with no subscription, no scan limits, and no expiring QR codes.",
+      "date_published": "2026-03-22T00:00:00Z",
+      "date_modified": "2026-03-22T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/uniqode-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/uniqode-alternative/",
+      "title": "Best Uniqode Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a Uniqode (Beaconstac) alternative? Our free vCard QR code generator creates professional contact codes with no subscription, no scan limits, and no expiring QR codes.",
+      "content_text": "Looking for a Uniqode (Beaconstac) alternative? Our free vCard QR code generator creates professional contact codes with no subscription, no scan limits, and no expiring QR codes.",
+      "date_published": "2026-03-21T00:00:00Z",
+      "date_modified": "2026-03-21T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/compzets-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/compzets-alternative/",
+      "title": "Best Compzets QR Code Generator Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Compzets QR Code Generator is discontinued. Our free vCard QR code generator is the best alternative — create professional contact codes with custom colors, bulk CSV upload, and complete privacy.",
+      "content_text": "Compzets QR Code Generator is discontinued. Our free vCard QR code generator is the best alternative — create professional contact codes with custom colors, bulk CSV upload, and complete privacy.",
+      "date_published": "2026-03-20T00:00:00Z",
+      "date_modified": "2026-03-20T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/online-qr-code-image-generator-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/online-qr-code-image-generator-alternative/",
+      "title": "Best Online QR Code Image Generator Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for an Online QR Code Image Generator alternative? Our free vCard QR code generator creates professional contact codes with custom colors, bulk CSV upload, and complete privacy.",
+      "content_text": "Looking for an Online QR Code Image Generator alternative? Our free vCard QR code generator creates professional contact codes with custom colors, bulk CSV upload, and complete privacy.",
+      "date_published": "2026-03-19T00:00:00Z",
+      "date_modified": "2026-03-19T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/free-qr-code-generator-com-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/free-qr-code-generator-com-alternative/",
+      "title": "Best free-qr-code-generator.com Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a free-qr-code-generator.com alternative? Our free vCard QR code generator creates unlimited contact codes with no signup, no upsells, and complete privacy.",
+      "content_text": "Looking for a free-qr-code-generator.com alternative? Our free vCard QR code generator creates unlimited contact codes with no signup, no upsells, and complete privacy.",
+      "date_published": "2026-03-18T00:00:00Z",
+      "date_modified": "2026-03-18T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/vcard-qr-code-format/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/vcard-qr-code-format/",
+      "title": "vCard QR Code Format: Copy-Paste VCF Examples for iPhone &amp; Android",
+      "summary": "Copy working vCard QR code format examples for iPhone and Android. See VCF fields, vCard 3.0 syntax, common mistakes, and scan-safe QR tips.",
+      "content_text": "Copy working vCard QR code format examples for iPhone and Android. See VCF fields, vCard 3.0 syntax, common mistakes, and scan-safe QR tips.",
+      "date_published": "2026-03-17T00:00:00Z",
+      "date_modified": "2026-03-17T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-tiger-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-tiger-alternative/",
+      "title": "Best QR Tiger Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a QR Tiger alternative? Our free vCard QR code generator creates unlimited contact codes with no signup, no scan limits, and complete privacy.",
+      "content_text": "Looking for a QR Tiger alternative? Our free vCard QR code generator creates unlimited contact codes with no signup, no scan limits, and complete privacy.",
+      "date_published": "2026-03-17T00:00:00Z",
+      "date_modified": "2026-03-17T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/vcard-garden-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/vcard-garden-alternative/",
+      "title": "Best vCard Garden Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a vCard Garden alternative? Our free vCard QR code generator creates unlimited contact codes with no signup, no monthly fees, and complete privacy.",
+      "content_text": "Looking for a vCard Garden alternative? Our free vCard QR code generator creates unlimited contact codes with no signup, no monthly fees, and complete privacy.",
+      "date_published": "2026-03-16T00:00:00Z",
+      "date_modified": "2026-03-16T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qrvcards-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qrvcards-alternative/",
+      "title": "Best QRvCards Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a QRvCards alternative? Our free vCard QR code generator creates unlimited contact codes with no signup, no subscription, and complete privacy.",
+      "content_text": "Looking for a QRvCards alternative? Our free vCard QR code generator creates unlimited contact codes with no signup, no subscription, and complete privacy.",
+      "date_published": "2026-03-15T00:00:00Z",
+      "date_modified": "2026-03-15T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/contact-et-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/contact-et-alternative/",
+      "title": "Best Contact.et Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a Contact.et alternative? Our free vCard QR code generator creates unlimited contact codes with customizable colors, bulk CSV upload, and complete privacy.",
+      "content_text": "Looking for a Contact.et alternative? Our free vCard QR code generator creates unlimited contact codes with customizable colors, bulk CSV upload, and complete privacy.",
+      "date_published": "2026-03-14T00:00:00Z",
+      "date_modified": "2026-03-14T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-studio-pro-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-studio-pro-alternative/",
+      "title": "Best QR Studio PRO Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a QR Studio PRO alternative? Our free vCard QR code generator creates unlimited contact codes with no signup, no app download, and complete privacy.",
+      "content_text": "Looking for a QR Studio PRO alternative? Our free vCard QR code generator creates unlimited contact codes with no signup, no app download, and complete privacy.",
+      "date_published": "2026-03-13T00:00:00Z",
+      "date_modified": "2026-03-13T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qrcodefree-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qrcodefree-alternative/",
+      "title": "Best QRCodeFree Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a QRCodeFree alternative? The site is no longer active. Our free vCard QR code generator creates unlimited contact codes with no signup and complete privacy.",
+      "content_text": "Looking for a QRCodeFree alternative? The site is no longer active. Our free vCard QR code generator creates unlimited contact codes with no signup and complete privacy.",
+      "date_published": "2026-03-12T00:00:00Z",
+      "date_modified": "2026-03-12T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/midiacode-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/midiacode-alternative/",
+      "title": "Best Midiacode Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a Midiacode alternative? Our free vCard QR code generator creates unlimited contact codes with no signup, no tracking, and complete privacy.",
+      "content_text": "Looking for a Midiacode alternative? Our free vCard QR code generator creates unlimited contact codes with no signup, no tracking, and complete privacy.",
+      "date_published": "2026-03-11T00:00:00Z",
+      "date_modified": "2026-03-11T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-dive-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-dive-alternative/",
+      "title": "Best QR Dive Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a QR Dive alternative? Our free vCard QR code generator creates unlimited contact codes with no signup, no tracking, and complete privacy.",
+      "content_text": "Looking for a QR Dive alternative? Our free vCard QR code generator creates unlimited contact codes with no signup, no tracking, and complete privacy.",
+      "date_published": "2026-03-10T00:00:00Z",
+      "date_modified": "2026-03-10T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/mini-qr-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/mini-qr-alternative/",
+      "title": "Best Mini QR Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a Mini QR alternative? Our free vCard QR code generator creates unlimited contact codes with no signup, no tracking, and complete privacy.",
+      "content_text": "Looking for a Mini QR alternative? Our free vCard QR code generator creates unlimited contact codes with no signup, no tracking, and complete privacy.",
+      "date_published": "2026-03-09T00:00:00Z",
+      "date_modified": "2026-03-09T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/safercodes-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/safercodes-alternative/",
+      "title": "Best SaferCodes Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a SaferCodes alternative? Our free vCard QR code generator creates unlimited contact codes without COVID check-in tools or monthly subscriptions.",
+      "content_text": "Looking for a SaferCodes alternative? Our free vCard QR code generator creates unlimited contact codes without COVID check-in tools or monthly subscriptions.",
+      "date_published": "2026-03-08T00:00:00Z",
+      "date_modified": "2026-03-08T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/free-qr-code-generator-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/free-qr-code-generator-alternative/",
+      "title": "Best Free QR Code Generator Alternative for vCard QR Codes (2026)",
+      "summary": "Looking for a Free QR Code Generator alternative? Our free vCard QR code generator creates unlimited contact codes with no signup, no tracking, and complete privacy.",
+      "content_text": "Looking for a Free QR Code Generator alternative? Our free vCard QR code generator creates unlimited contact codes with no signup, no tracking, and complete privacy.",
+      "date_published": "2026-03-08T00:00:00Z",
+      "date_modified": "2026-03-08T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qrfy-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qrfy-alternative/",
+      "title": "Best QRFY Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a QRFY alternative? Compare features, pricing, and privacy. Create free vCard QR codes instantly with no signup, no subscription, and no expiring codes.",
+      "content_text": "Looking for a QRFY alternative? Compare features, pricing, and privacy. Create free vCard QR codes instantly with no signup, no subscription, and no expiring codes.",
+      "date_published": "2026-03-07T00:00:00Z",
+      "date_modified": "2026-03-07T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-factory-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-factory-alternative/",
+      "title": "Best QR Factory Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a QR Factory alternative? Our free vCard QR code generator creates unlimited contact codes without subscriptions, desktop apps, or cloud storage.",
+      "content_text": "Looking for a QR Factory alternative? Our free vCard QR code generator creates unlimited contact codes without subscriptions, desktop apps, or cloud storage.",
+      "date_published": "2026-03-07T00:00:00Z",
+      "date_modified": "2026-03-07T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/business-card-qr-code-generator/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/business-card-qr-code-generator/",
+      "title": "Free QR Code Generator for Business Cards — Create vCard QR Codes (2026)",
+      "summary": "Free QR code generator for business cards — create a scannable vCard QR code for your visiting card in seconds. No signup, no subscription. Works on iPhone &amp; Android.",
+      "content_text": "Free QR code generator for business cards — create a scannable vCard QR code for your visiting card in seconds. No signup, no subscription. Works on iPhone &amp; Android.",
+      "date_published": "2026-03-07T00:00:00Z",
+      "date_modified": "2026-03-07T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-planet-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-planet-alternative/",
+      "title": "Best QR Planet Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a QR Planet alternative? Our free vCard QR code generator creates unlimited contact codes with no signup, no tracking, and complete privacy.",
+      "content_text": "Looking for a QR Planet alternative? Our free vCard QR code generator creates unlimited contact codes with no signup, no tracking, and complete privacy.",
+      "date_published": "2026-03-05T00:00:00Z",
+      "date_modified": "2026-03-05T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-code-dynamic-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-code-dynamic-alternative/",
+      "title": "Best QR Code Dynamic Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a QR Code Dynamic alternative? Our free vCard QR code generator creates unlimited static contact codes with no subscription or scan limits.",
+      "content_text": "Looking for a QR Code Dynamic alternative? Our free vCard QR code generator creates unlimited static contact codes with no subscription or scan limits.",
+      "date_published": "2026-03-03T00:00:00Z",
+      "date_modified": "2026-03-03T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/metriqr-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/metriqr-alternative/",
+      "title": "Best MetriQR Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a MetriQR alternative? Our free vCard QR code generator offers unlimited codes without analytics subscriptions. Compare features and pricing.",
+      "content_text": "Looking for a MetriQR alternative? Our free vCard QR code generator offers unlimited codes without analytics subscriptions. Compare features and pricing.",
+      "date_published": "2026-03-02T00:00:00Z",
+      "date_modified": "2026-03-02T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-code-ai-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-code-ai-alternative/",
+      "title": "Best QR Code AI Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a QR Code AI alternative? Our free vCard QR code generator creates professional contact QR codes without AI complexity or subscriptions.",
+      "content_text": "Looking for a QR Code AI alternative? Our free vCard QR code generator creates professional contact QR codes without AI complexity or subscriptions.",
+      "date_published": "2026-03-01T00:00:00Z",
+      "date_modified": "2026-03-01T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/autonix-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/autonix-alternative/",
+      "title": "Best Autonix Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for an Autonix alternative? Our free vCard QR code generator offers unlimited codes, no signup, and browser-based privacy. Compare features and pricing.",
+      "content_text": "Looking for an Autonix alternative? Our free vCard QR code generator offers unlimited codes, no signup, and browser-based privacy. Compare features and pricing.",
+      "date_published": "2026-02-28T00:00:00Z",
+      "date_modified": "2026-02-28T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/yohn-io-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/yohn-io-alternative/",
+      "title": "Best Yohn.io Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a Yohn.io alternative? Compare features, pricing, and privacy. Create free vCard QR codes instantly with no signup, no subscription, and no expiring codes.",
+      "content_text": "Looking for a Yohn.io alternative? Compare features, pricing, and privacy. Create free vCard QR codes instantly with no signup, no subscription, and no expiring codes.",
+      "date_published": "2026-02-27T00:00:00Z",
+      "date_modified": "2026-02-27T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/scanova-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/scanova-alternative/",
+      "title": "Best Scanova Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a Scanova alternative? Our free vCard QR code generator offers unlimited codes, no signup, and browser-based privacy. Compare features and pricing.",
+      "content_text": "Looking for a Scanova alternative? Our free vCard QR code generator offers unlimited codes, no signup, and browser-based privacy. Compare features and pricing.",
+      "date_published": "2026-02-26T00:00:00Z",
+      "date_modified": "2026-02-26T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/kaywa-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/kaywa-alternative/",
+      "title": "Best Kaywa QR Code Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a Kaywa QR Code alternative? Compare features, pricing, and privacy. Create free vCard QR codes instantly with no signup, no subscription, and no verification.",
+      "content_text": "Looking for a Kaywa QR Code alternative? Compare features, pricing, and privacy. Create free vCard QR codes instantly with no signup, no subscription, and no verification.",
+      "date_published": "2026-02-25T00:00:00Z",
+      "date_modified": "2026-02-25T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-code-generator-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-code-generator-alternative/",
+      "title": "Best QR Code Generator Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a QR Code Generator (qr-code-generator.com) alternative? Compare features, pricing, and privacy. Create free vCard QR codes with no signup or subscription.",
+      "content_text": "Looking for a QR Code Generator (qr-code-generator.com) alternative? Compare features, pricing, and privacy. Create free vCard QR codes with no signup or subscription.",
+      "date_published": "2026-02-24T00:00:00Z",
+      "date_modified": "2026-02-24T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-io-alternative/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-io-alternative/",
+      "title": "Best QR.io Alternative for vCard QR Codes (Free, 2026)",
+      "summary": "Looking for a QR.io alternative? Our free vCard QR code generator offers privacy-first, no-signup contact sharing. Compare features, pricing, and see why users switch.",
+      "content_text": "Looking for a QR.io alternative? Our free vCard QR code generator offers privacy-first, no-signup contact sharing. Compare features, pricing, and see why users switch.",
+      "date_published": "2026-02-22T00:00:00Z",
+      "date_modified": "2026-02-22T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/add-logo-to-qr-code/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/add-logo-to-qr-code/",
+      "title": "How to Add a Logo to Your QR Code (Free Guide + Tool) | 2026",
+      "summary": "Learn how to add a logo to your QR code step by step. Free guide covering logo sizing, error correction, and best practices. Try our free logo QR code generator.",
+      "content_text": "Learn how to add a logo to your QR code step by step. Free guide covering logo sizing, error correction, and best practices. Try our free logo QR code generator.",
+      "date_published": "2026-02-22T00:00:00Z",
+      "date_modified": "2026-02-22T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/design-that-converts-vcard-qr-code/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/design-that-converts-vcard-qr-code/",
+      "title": "Best QR Code Design Tips to Get More Scans (2026)",
+      "summary": "Design a vCard QR code that people actually scan. Learn colors, logos, frames & layout tips to boost your QR code scan rate. Free design guide.",
+      "content_text": "Design a vCard QR code that people actually scan. Learn colors, logos, frames & layout tips to boost your QR code scan rate. Free design guide.",
+      "date_published": "2026-02-09T00:00:00Z",
+      "date_modified": "2026-02-09T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/privacy-first-digital-business-card/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/privacy-first-digital-business-card/",
+      "title": "Privacy-First Digital Business Card: Secure QR Guide",
+      "summary": "Create a private, GDPR-friendly digital business card with QR codes. No data stored on servers—your contacts stay secure. Free privacy guide.",
+      "content_text": "Create a private, GDPR-friendly digital business card with QR codes. No data stored on servers—your contacts stay secure. Free privacy guide.",
+      "date_published": "2026-02-07T00:00:00Z",
+      "date_modified": "2026-02-07T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/digital-networking-trends-2026/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/digital-networking-trends-2026/",
+      "title": "7 Digital Networking Trends for 2026 (QR Codes & AI)",
+      "summary": "Discover the top digital networking trends in 2026—QR code business cards, AI contacts, NFC sharing & more. See what",
+      "content_text": "Discover the top digital networking trends in 2026—QR code business cards, AI contacts, NFC sharing & more. See what",
+      "date_published": "2026-02-06T00:00:00Z",
+      "date_modified": "2026-02-06T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/dynamic-vs-static-vcard-qr-codes/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/dynamic-vs-static-vcard-qr-codes/",
+      "title": "Dynamic vs Static QR Code: Which Is Better? (2026)",
+      "summary": "Dynamic vs static QR codes explained—pros, cons, costs & best use cases. Find out which vCard QR code type is right for your business card.",
+      "content_text": "Dynamic vs static QR codes explained—pros, cons, costs & best use cases. Find out which vCard QR code type is right for your business card.",
+      "date_published": "2026-02-05T00:00:00Z",
+      "date_modified": "2026-02-05T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/nfc-vs-qr-code-business-cards/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/nfc-vs-qr-code-business-cards/",
+      "title": "NFC vs QR Code Business Cards: Best Choice in 2026",
+      "summary": "NFC vs QR code business cards compared—cost, compatibility, ease of use & scan rates. Find the best digital business card for you.",
+      "content_text": "NFC vs QR code business cards compared—cost, compatibility, ease of use & scan rates. Find the best digital business card for you.",
+      "date_published": "2026-02-04T00:00:00Z",
+      "date_modified": "2026-02-04T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-code-on-resume/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-code-on-resume/",
+      "title": "QR Code on Resume: How to Stand Out in 2026 (Free)",
+      "summary": "Add a QR code to your resume to impress recruiters and share your contact info instantly. Free generator, ATS-safe tips & placement guide.",
+      "content_text": "Add a QR code to your resume to impress recruiters and share your contact info instantly. Free generator, ATS-safe tips & placement guide.",
+      "date_published": "2026-02-03T00:00:00Z",
+      "date_modified": "2026-02-03T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/how-to-scan-vcard-qr-code-android-iphone/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/how-to-scan-vcard-qr-code-android-iphone/",
+      "title": "How to Scan a QR Code on iPhone & Android (2026)",
+      "summary": "Scan any QR code on iPhone or Android in seconds. Step-by-step guide to saving vCard contacts using your camera, Google Lens, or QR scanner app.",
+      "content_text": "Scan any QR code on iPhone or Android in seconds. Step-by-step guide to saving vCard contacts using your camera, Google Lens, or QR scanner app.",
+      "date_published": "2026-01-29T00:00:00Z",
+      "date_modified": "2026-01-29T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/mecard-vs-vcard-qr-code/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/mecard-vs-vcard-qr-code/",
+      "title": "MeCard vs vCard: QR Code Format Comparison (2026)",
+      "summary": "MeCard vs vCard—which QR code format is better for business cards? Compare features, compatibility & size. Free guide to choosing the right one.",
+      "content_text": "MeCard vs vCard—which QR code format is better for business cards? Compare features, compatibility & size. Free guide to choosing the right one.",
+      "date_published": "2026-01-28T00:00:00Z",
+      "date_modified": "2026-01-28T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/vcard-qr-code-vs-paper-business-cards/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/vcard-qr-code-vs-paper-business-cards/",
+      "title": "QR Code vs Paper Business Cards: Which Is Better? (2026)",
+      "summary": "QR code vs paper business cards compared—cost, eco-impact, scan speed & networking results. See why professionals are switching to digital.",
+      "content_text": "QR code vs paper business cards compared—cost, eco-impact, scan speed & networking results. See why professionals are switching to digital.",
+      "date_published": "2026-01-11T00:00:00Z",
+      "date_modified": "2026-01-11T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/vcard-qr-code/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/vcard-qr-code/",
+      "title": "What Is a vCard QR Code? Free Guide & Generator (2026)",
+      "summary": "Learn what a vCard QR code is, how it works, and create one for free in seconds. Complete guide with examples, best practices & troubleshooting.",
+      "content_text": "Learn what a vCard QR code is, how it works, and create one for free in seconds. Complete guide with examples, best practices & troubleshooting.",
+      "date_published": "2025-09-21T00:00:00Z",
+      "date_modified": "2025-09-21T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/vcard-qr-code-download-guide/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/vcard-qr-code-download-guide/",
+      "title": "Download vCard QR Code as PNG or SVG (Free, 2026)",
+      "summary": "Download your vCard QR code in high-res PNG or SVG format for free. Best resolution settings for print, plus sharing tips and troubleshooting.",
+      "content_text": "Download your vCard QR code in high-res PNG or SVG format for free. Best resolution settings for print, plus sharing tips and troubleshooting.",
+      "date_published": "2025-09-21T00:00:00Z",
+      "date_modified": "2025-09-21T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/vcard-qr-code-best-practices/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/vcard-qr-code-best-practices/",
+      "title": "vCard QR Code Best Practices for 2026 (Complete Guide)",
+      "summary": "Follow these vCard QR code best practices for perfect scans every time. Covers size, color, placement, print DPI & testing. Free checklist included.",
+      "content_text": "Follow these vCard QR code best practices for perfect scans every time. Covers size, color, placement, print DPI & testing. Free checklist included.",
+      "date_published": "2025-09-21T00:00:00Z",
+      "date_modified": "2025-09-21T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-vcard-for-networking-events/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-vcard-for-networking-events/",
+      "title": "Best vCard QR Code for Networking Events (2026)",
+      "summary": "Share your contact info at networking events with a free vCard QR code. Prepare, display & follow up like a pro—complete event guide inside.",
+      "content_text": "Share your contact info at networking events with a free vCard QR code. Prepare, display & follow up like a pro—complete event guide inside.",
+      "date_published": "2025-09-21T00:00:00Z",
+      "date_modified": "2025-09-21T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-code-vcf-contact-file/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-code-vcf-contact-file/",
+      "title": "QR Code VCF Contact File: Understanding vCard File Format",
+      "summary": "Learn about VCF files and how they work with QR codes. Understand the vCard format that makes contact QR codes universally compatible across all devices.",
+      "content_text": "Learn about VCF files and how they work with QR codes. Understand the vCard format that makes contact QR codes universally compatible across all devices.",
+      "date_published": "2025-09-21T00:00:00Z",
+      "date_modified": "2025-09-21T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-code-contact-card/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-code-contact-card/",
+      "title": "Free QR Code Contact Card Generator (2026 Guide)",
+      "summary": "Create a free QR code contact card that saves your details to any phone instantly. Design, print & share your digital business card in minutes.",
+      "content_text": "Create a free QR code contact card that saves your details to any phone instantly. Design, print & share your digital business card in minutes.",
+      "date_published": "2025-09-21T00:00:00Z",
+      "date_modified": "2025-09-21T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-code-business-contact-tips/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-code-business-contact-tips/",
+      "title": "10 QR Code Business Card Tips That Work (2026)",
+      "summary": "10 proven tips to create and share QR code business cards that get scanned. Boost your networking with vCard QR codes—free guide inside.",
+      "content_text": "10 proven tips to create and share QR code business cards that get scanned. Boost your networking with vCard QR codes—free guide inside.",
+      "date_published": "2025-09-21T00:00:00Z",
+      "date_modified": "2025-09-21T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-code-and-vcard-guide/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-code-and-vcard-guide/",
+      "title": "What Is a vCard QR Code? How It Works, Format &amp; Free Generator (2026)",
+      "summary": "Learn what a vCard QR code is, how the vCard format works, and create one for free. Covers vCard 3.0 syntax, iPhone &amp; Android compatibility, and MeCard vs vCard differences.",
+      "content_text": "Learn what a vCard QR code is, how the vCard format works, and create one for free. Covers vCard 3.0 syntax, iPhone &amp; Android compatibility, and MeCard vs vCard differences.",
+      "date_published": "2025-09-21T00:00:00Z",
+      "date_modified": "2025-09-21T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/phone-contact-qr-code-how-to/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/phone-contact-qr-code-how-to/",
+      "title": "How to Make a QR Code for Your Phone Number (Free)",
+      "summary": "Create a free QR code for your phone number in 30 seconds. When scanned, it saves your contact instantly. Works on all smartphones—try it now.",
+      "content_text": "Create a free QR code for your phone number in 30 seconds. When scanned, it saves your contact instantly. Works on all smartphones—try it now.",
+      "date_published": "2025-09-21T00:00:00Z",
+      "date_modified": "2025-09-21T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/email-vcard-qr-code-generator/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/email-vcard-qr-code-generator/",
+      "title": "Free Email QR Code Generator – Create vCard in Seconds",
+      "summary": "Generate a free QR code with your email address and contact info. Add it to business cards so people save your email instantly. No signup required.",
+      "content_text": "Generate a free QR code with your email address and contact info. Add it to business cards so people save your email instantly. No signup required.",
+      "date_published": "2025-09-21T00:00:00Z",
+      "date_modified": "2025-09-21T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/contact-qr-code-printing-guide/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/contact-qr-code-printing-guide/",
+      "title": "How to Print QR Codes: Size, DPI & Tips (2026 Guide)",
+      "summary": "Learn the best QR code print size, DPI, and paper type for business cards & flyers. Avoid scanning failures with our free printing checklist.",
+      "content_text": "Learn the best QR code print size, DPI, and paper type for business cards & flyers. Avoid scanning failures with our free printing checklist.",
+      "date_published": "2025-09-21T00:00:00Z",
+      "date_modified": "2025-09-21T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/contact-qr-code-generator/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/contact-qr-code-generator/",
+      "title": "Free Contact QR Code Generator: Share Your Info Instantly",
+      "summary": "Create a free contact QR code generator to share your phone number, email, and details with a single scan. Works offline, no signup required.",
+      "content_text": "Create a free contact QR code generator to share your phone number, email, and details with a single scan. Works offline, no signup required.",
+      "date_published": "2025-09-21T00:00:00Z",
+      "date_modified": "2025-09-21T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/business-qr-code-contactless-card/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/business-qr-code-contactless-card/",
+      "title": "Free Contactless Business Card QR Code (2026)",
+      "summary": "Create a free contactless QR code business card to share your contact info instantly—no app needed. Step-by-step guide to touchless networking.",
+      "content_text": "Create a free contactless QR code business card to share your contact info instantly—no app needed. Step-by-step guide to touchless networking.",
+      "date_published": "2025-09-21T00:00:00Z",
+      "date_modified": "2025-09-21T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/address-qr-code-business-card/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/address-qr-code-business-card/",
+      "title": "Address QR Code for Business Cards: Include Your Location",
+      "summary": "Learn how to add your business address to a QR code on your business card. Complete guide with privacy tips, formatting advice, and best practices.",
+      "content_text": "Learn how to add your business address to a QR code on your business card. Complete guide with privacy tips, formatting advice, and best practices.",
+      "date_published": "2025-09-21T00:00:00Z",
+      "date_modified": "2025-09-21T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/vcard-qr-code-generator/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/vcard-qr-code-generator/",
+      "title": "Free vCard QR Code Generator - No Signup, No Watermark",
+      "summary": "Create a free vCard QR code people can scan and save to contacts on iPhone or Android. No signup, no watermark, private browser-based generation.",
+      "content_text": "Create a free vCard QR code people can scan and save to contacts on iPhone or Android. No signup, no watermark, private browser-based generation.",
+      "date_published": "2025-09-20T00:00:00Z",
+      "date_modified": "2025-09-20T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/vcard-export-guide/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/vcard-export-guide/",
+      "title": "How to Export & Import VCF Contacts (2026 Guide)",
+      "summary": "Export and import vCard VCF contact files between iPhone, Android, Outlook & Gmail. Free step-by-step guide to transferring contacts easily.",
+      "content_text": "Export and import vCard VCF contact files between iPhone, Android, Outlook & Gmail. Free step-by-step guide to transferring contacts easily.",
+      "date_published": "2025-09-20T00:00:00Z",
+      "date_modified": "2025-09-20T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/secure-qr-code-sharing/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/secure-qr-code-sharing/",
+      "title": "Is Sharing QR Codes Safe? QR Code Security Guide (2026)",
+      "summary": "Learn how to share QR codes safely and protect your contact information. Privacy tips, security risks to avoid & best practices for vCard QR codes.",
+      "content_text": "Learn how to share QR codes safely and protect your contact information. Privacy tips, security risks to avoid & best practices for vCard QR codes.",
+      "date_published": "2025-09-20T00:00:00Z",
+      "date_modified": "2025-09-20T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-code-networking-tips/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-code-networking-tips/",
+      "title": "7 QR Code Networking Tips to Make Better Connections at Events",
+      "summary": "Master professional networking with QR codes. Learn 7 practical tips to prepare, share, and follow up using vCard QR codes at conferences, meetups, and business events.",
+      "content_text": "Master professional networking with QR codes. Learn 7 practical tips to prepare, share, and follow up using vCard QR codes at conferences, meetups, and business events.",
+      "date_published": "2025-09-20T00:00:00Z",
+      "date_modified": "2025-09-20T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-code-marketing-ideas/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-code-marketing-ideas/",
+      "title": "QR Code Marketing Ideas: Boost Engagement & Conversions",
+      "summary": "Discover creative QR code marketing ideas to boost engagement and drive conversions with dynamic QR codes, custom designs, and analytics.",
+      "content_text": "Discover creative QR code marketing ideas to boost engagement and drive conversions with dynamic QR codes, custom designs, and analytics.",
+      "date_published": "2025-09-20T00:00:00Z",
+      "date_modified": "2025-09-20T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/qr-code-follow-up-ideas/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/qr-code-follow-up-ideas/",
+      "title": "QR Code Follow-Up Ideas — Turn Scans Into Lasting Business Relationships",
+      "summary": "Discover 5 proven follow-up strategies after someone scans your QR code business card. Learn timing tips, CRM integration, and techniques to convert contacts into clients.",
+      "content_text": "Discover 5 proven follow-up strategies after someone scans your QR code business card. Learn timing tips, CRM integration, and techniques to convert contacts into clients.",
+      "date_published": "2025-09-20T00:00:00Z",
+      "date_modified": "2025-09-20T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/event-networking-playbook/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/event-networking-playbook/",
+      "title": "How to Use QR Codes at Conferences & Events (2026)",
+      "summary": "Network smarter at conferences with QR code business cards. Step-by-step playbook for sharing contacts at events, trade shows & meetups.",
+      "content_text": "Network smarter at conferences with QR code business cards. Step-by-step playbook for sharing contacts at events, trade shows & meetups.",
+      "date_published": "2025-09-20T00:00:00Z",
+      "date_modified": "2025-09-20T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/digital-business-card-strategies/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/digital-business-card-strategies/",
+      "title": "Digital Business Card Strategies — Free vCard QR Code Guide",
+      "summary": "Effective strategies for using digital vCard QR codes to replace paper cards, engage leads, and follow up with intention.",
+      "content_text": "Effective strategies for using digital vCard QR codes to replace paper cards, engage leads, and follow up with intention.",
+      "date_published": "2025-09-20T00:00:00Z",
+      "date_modified": "2025-09-20T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/customize-qr-codes/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/customize-qr-codes/",
+      "title": "How to Customize QR Codes With Colors & Logos (2026)",
+      "summary": "Customize your vCard QR code with brand colors, logos, and unique designs. Free guide to creating professional QR codes that get scanned more.",
+      "content_text": "Customize your vCard QR code with brand colors, logos, and unique designs. Free guide to creating professional QR codes that get scanned more.",
+      "date_published": "2025-09-20T00:00:00Z",
+      "date_modified": "2025-09-20T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.vcardqrcodegenerator.com/blog/contact-management-workflows/",
+      "url": "https://www.vcardqrcodegenerator.com/blog/contact-management-workflows/",
+      "title": "Contact Management Workflows After a QR Code Scan",
+      "summary": "Organize new connections captured via QR codes and vCards.",
+      "content_text": "Organize new connections captured via QR codes and vCards.",
+      "date_published": "2025-09-20T00:00:00Z",
+      "date_modified": "2025-09-20T00:00:00Z",
+      "authors": [
+        {
+          "name": "vCard QR Code Generator",
+          "url": "https://www.vcardqrcodegenerator.com/"
+        }
+      ]
+    }
+  ]
+}
