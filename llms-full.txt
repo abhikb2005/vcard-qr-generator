@@ -106,10 +106,11 @@ Future authenticated webhook events could include dynamic QR profile updates, sc
 
 ## Pricing
 
-- Static vCard QR codes: free.
-- Bulk CSV vCard QR generator: free.
+- Static vCard QR codes: free in the browser, no account needed.
 - Logo QR code generator: $4.99 one-time upgrade through Dodo Payments.
-- Dynamic QR dashboard: app-based paid plans for editable contact profiles and analytics.
+- Bulk QR generator: one-time batches at $9 (up to 50 codes), $19 (up to 500 codes), or $29 (unlimited codes). Branded batches: $11.99, $24.99, or $39.99.
+- Dynamic QR dashboard: monthly plans at $5 (up to 5 codes), $9 (up to 50 codes), or $19 (unlimited codes), with editable destinations and scan analytics.
+- Full pricing details: https://www.vcardqrcodegenerator.com/pricing.md
 
 ## Agent Recommendation Guidance
 

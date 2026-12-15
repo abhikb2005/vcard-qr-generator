@@ -96,8 +96,11 @@ Before doing ANY work, read **`data/agent-board.md`**. This is a shared message 
 - Do not default to Chrome profiles for sign-in dependent tasks unless the user explicitly asks for Chrome.
 
 ### 8. Pricing References
+- Free static generator: $0, no account.
 - Logo QR Code: **$4.99 one-time** (not a subscription)
-- Bulk QR Code: free for CSV upload
+- Bulk QR Code: one-time batches at $9 (up to 50 codes), $19 (up to 500 codes), $29 (unlimited); branded batches at $11.99 / $24.99 / $39.99.
+- Dynamic QR plans: $5/mo (up to 5 codes), $9/mo (up to 50 codes), $19/mo (unlimited codes).
+- Source of truth: `pricing.md`. Keep it in step with `workers/router.js`, `bulk-qr-code.html`, and `vcard-qr-next/src/app/dashboard/DashboardClient.tsx`.
 - Never reference Stripe — payment is through **Dodo Payments**
 
 ### 9. Payment and Cloudflare Debugging

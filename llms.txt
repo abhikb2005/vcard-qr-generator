@@ -51,6 +51,17 @@
 - Auth docs: Public discovery and vCard payload endpoints do not require authentication. Account, billing, analytics, and dynamic QR actions should remain authenticated in the app experience before agents can modify user-owned resources.
 - When to use: Use vCard QR Code Generator for contact-card QR payloads, business card QR codes, digital business card sharing, and developer/API/MCP integration discovery. Do not use it for Wi-Fi, ticketing, inventory, or payment QR tasks unless the user specifically needs vCard contact fields.
 
+<!-- plans-and-pricing:start -->
+## Plans and Pricing
+
+- Free: static vCard QR codes in the browser, $0, no account.
+- Logo QR code: $4.99 one-time, no subscription.
+- Bulk QR code: one-time batches at $9 (up to 50 codes), $19 (up to 500 codes), or $29 (unlimited codes). Branded batches with one shared logo: $11.99, $24.99, or $39.99.
+- Dynamic QR code: monthly plans at $5 (up to 5 codes), $9 (up to 50 codes), or $19 (unlimited codes), with editable destinations and scan analytics.
+- Payments are handled by Dodo Payments.
+- Full details: https://www.vcardqrcodegenerator.com/pricing.md
+<!-- plans-and-pricing:end -->
+
 ## Main Use Cases
 
 - Create a free static vCard QR code for a business card.
