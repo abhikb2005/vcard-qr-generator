@@ -29,3 +29,13 @@ test('the blog hub uses the preferred canonical host', () => {
   assert.ok(canonical, 'blogs/index.html needs a canonical link');
   assert.equal(canonical[1], `${preferredHost}/blogs/`);
 });
+
+test('the blog hub loads the consent script once and keeps the canonical host', () => {
+  const page = fs.readFileSync(path.join(root, 'blogs', 'index.html'), 'utf8');
+  const consent = page.match(/<script src="\/consent\.js"><\/script>/g) || [];
+
+  assert.equal(consent.length, 1, 'blogs/index.html must load /consent.js exactly once');
+  assert.equal((page.match(/<link rel="canonical"/g) || []).length, 1, 'blogs/index.html needs one canonical link');
+  const apex = [...page.matchAll(/href="(https:\/\/vcardqrcodegenerator\.com\/[^"]*)"/g)].map((m) => m[1]);
+  assert.deepEqual(apex, [], 'blogs/index.html internal links must use the www host');
+});

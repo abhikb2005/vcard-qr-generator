@@ -22,6 +22,9 @@ END = "<!-- blog-plain-list:end -->"
 
 APEX_CANONICAL = '<link rel="canonical" href="https://vcardqrcodegenerator.com/blogs/">'
 WWW_CANONICAL = '<link rel="canonical" href="https://www.vcardqrcodegenerator.com/blogs/">'
+CONSENT_TAG = '<script src="/consent.js"></script>'
+APEX_LINK_PREFIX = 'href="https://vcardqrcodegenerator.com/'
+WWW_LINK_PREFIX = 'href="https://www.vcardqrcodegenerator.com/'
 
 
 def post_links(posts: list[dict]) -> list[tuple[str, str]]:
@@ -80,6 +83,13 @@ def main() -> int:
 
     if APEX_CANONICAL in updated:
         updated = updated.replace(APEX_CANONICAL, WWW_CANONICAL)
+
+    # The hub must load the consent script once and point links at the www host.
+    first = updated.find(CONSENT_TAG)
+    if first != -1:
+        rest = updated[first + len(CONSENT_TAG):].replace(CONSENT_TAG, "")
+        updated = updated[: first + len(CONSENT_TAG)] + rest
+    updated = updated.replace(APEX_LINK_PREFIX, WWW_LINK_PREFIX)
 
     if updated == page:
         print(f"Blog hub already lists {len(posts)} posts.")
