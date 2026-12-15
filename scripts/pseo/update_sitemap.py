@@ -219,6 +219,7 @@ def _write_sitemap(posts: List[Post]) -> None:
     include(ROOT / "dynamic-qr-code-generator.html")
     include(ROOT / "bulk-qr-code.html")
     include(ROOT / "vcard-qr-checker.html")
+    include(ROOT / "qr-code-print-checklist.html")
     include(ROOT / "alternatives" / "index.html")
 
     # Profession + city pages: include the hub and every generated page.

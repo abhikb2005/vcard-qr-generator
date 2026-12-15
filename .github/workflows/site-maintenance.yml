@@ -29,6 +29,9 @@ jobs:
       - name: Build alternatives hub
         run: python scripts/pseo/build_alternatives_hub.py
 
+      - name: Add QR print checklist page and signup promo
+        run: python scripts/pseo/add_checklist_page.py
+
       - name: Update Sitemap, Robots, Manifest
         run: python scripts/pseo/update_sitemap.py
 
@@ -57,7 +60,7 @@ jobs:
         run: python scripts/pseo/add_newsletter_backend.py
 
       - name: Verify canonical hosts and internal links
-        run: node --test tests/sitemap-canonical.test.cjs tests/blog-hub-links.test.cjs tests/blog-related-posts.test.cjs tests/alternatives-hub.test.cjs tests/city-pages.test.cjs tests/blog-feeds.test.cjs tests/pricing-plans.test.cjs tests/howto-schema.test.cjs tests/newsletter-form.test.cjs
+        run: node --test tests/sitemap-canonical.test.cjs tests/blog-hub-links.test.cjs tests/blog-related-posts.test.cjs tests/alternatives-hub.test.cjs tests/city-pages.test.cjs tests/blog-feeds.test.cjs tests/pricing-plans.test.cjs tests/howto-schema.test.cjs tests/newsletter-form.test.cjs tests/newsletter-checklist.test.cjs
         
       - name: Commit and push changes
         run: |
