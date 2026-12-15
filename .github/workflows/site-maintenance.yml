@@ -47,8 +47,11 @@ jobs:
       - name: Refresh pricing plans
         run: python scripts/pseo/refresh_plans.py
 
+      - name: Add HowTo schema to guides
+        run: python scripts/pseo/add_howto_schema.py
+
       - name: Verify canonical hosts and internal links
-        run: node --test tests/sitemap-canonical.test.cjs tests/blog-hub-links.test.cjs tests/blog-related-posts.test.cjs tests/alternatives-hub.test.cjs tests/city-pages.test.cjs tests/blog-feeds.test.cjs tests/pricing-plans.test.cjs
+        run: node --test tests/sitemap-canonical.test.cjs tests/blog-hub-links.test.cjs tests/blog-related-posts.test.cjs tests/alternatives-hub.test.cjs tests/city-pages.test.cjs tests/blog-feeds.test.cjs tests/pricing-plans.test.cjs tests/howto-schema.test.cjs
         
       - name: Commit and push changes
         run: |
