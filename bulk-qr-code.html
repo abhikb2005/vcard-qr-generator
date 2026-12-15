@@ -1183,6 +1183,24 @@ END:VCARD`;
             checkPayment();
 
         </script>
+<!-- newsletter-form:start -->
+<section id="newsletter-signup" aria-labelledby="newsletter-signup-heading" style="font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;background:#0f172a;color:#e2e8f0;padding:2.5rem 1.25rem;">
+  <div style="max-width:44rem;margin:0 auto;text-align:center;">
+    <h2 id="newsletter-signup-heading" style="font-size:1.5rem;font-weight:700;margin:0 0 .5rem;color:#ffffff;">Get product updates</h2>
+    <p style="margin:0 auto 1.25rem;max-width:34rem;color:#cbd5e1;line-height:1.6;">Free QR code tips and new feature news. No spam. Unsubscribe at any time.</p>
+    <form data-newsletter-form action="https://vcardqrcodegenerator.com/api/v1/newsletter" method="POST" novalidate style="display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;align-items:center;">
+      <label for="newsletter-email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;">Email address</label>
+      <input id="newsletter-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com" style="flex:1 1 16rem;min-width:0;max-width:22rem;padding:.8rem 1rem;border-radius:999px;border:1px solid #334155;background:#ffffff;color:#0f172a;font-size:1rem;">
+      <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none;">
+      <input type="hidden" name="source" value="">
+      <button type="submit" style="padding:.8rem 1.5rem;border-radius:999px;border:none;background:#6366f1;color:#ffffff;font-size:1rem;font-weight:700;cursor:pointer;">Subscribe</button>
+    </form>
+    <p data-newsletter-status role="status" aria-live="polite" style="min-height:1.5em;margin:.75rem 0 0;font-size:.95rem;color:#a5b4fc;"></p>
+    <p style="margin:.5rem 0 0;font-size:.8rem;color:#94a3b8;">We use your email only for product updates. See our <a href="/privacy-policy.html" style="color:#a5b4fc;">Privacy Policy</a>.</p>
+  </div>
+</section>
+<script src="/newsletter.js" defer></script>
+<!-- newsletter-form:end -->
 </body>
 
 </html>

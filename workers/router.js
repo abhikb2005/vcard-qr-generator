@@ -2102,6 +2102,65 @@ async function verifyStaticLogoPayment(request, env) {
   }, 200, { 'cache-control': 'no-store' });
 }
 
+
+const NEWSLETTER_EMAIL_PATTERN = /^[a-z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?)+$/;
+
+function normalizeNewsletterEmail(value) {
+  if (typeof value !== 'string') return '';
+  const email = value.trim().toLowerCase();
+  if (email.length > 254 || !NEWSLETTER_EMAIL_PATTERN.test(email)) return '';
+  return email;
+}
+
+async function handleNewsletterSignup(request, env) {
+  const noStore = { 'cache-control': 'no-store' };
+  if (request.method !== 'POST') {
+    return apiError('method_not_allowed', 'Use POST to subscribe to the newsletter.', 405, 'Send a JSON body with an email field.', {}, { ...noStore, allow: 'POST, OPTIONS' });
+  }
+
+  const contentType = String(request.headers.get('content-type') || '').toLowerCase();
+  let payload = {};
+  try {
+    if (contentType.includes('application/json')) {
+      payload = await request.json();
+    } else if (contentType.includes('application/x-www-form-urlencoded')) {
+      payload = Object.fromEntries(new URLSearchParams(await request.text()));
+    } else {
+      return apiError('unsupported_media_type', 'Send JSON or form-encoded data.', 415, 'Use content-type application/json.', {}, noStore);
+    }
+  } catch {
+    return apiError('invalid_body', 'The request body is not valid.', 400, 'Send a JSON body with an email field.', {}, noStore);
+  }
+
+  if (!payload || typeof payload !== 'object') {
+    return apiError('invalid_body', 'The request body is not valid.', 400, 'Send a JSON body with an email field.', {}, noStore);
+  }
+
+  if (typeof payload._honey === 'string' && payload._honey.trim()) {
+    return json({ ok: true, subscribed: true }, 200, noStore);
+  }
+
+  const email = normalizeNewsletterEmail(payload.email);
+  if (!email) {
+    return apiError('invalid_email', 'Enter a valid email address.', 400, 'Use an email address such as name@example.com.', {}, noStore);
+  }
+
+  const store = env && env.SUBSCRIBERS_KV;
+  if (!store) {
+    return apiError('newsletter_unavailable', 'Newsletter signup is not configured.', 503, 'Set the SUBSCRIBERS_KV binding on the Worker.', {}, noStore);
+  }
+
+  const source = typeof payload.source === 'string' ? payload.source.slice(0, 200) : '';
+  const record = { email, source, created_at: new Date().toISOString() };
+  try {
+    await store.put(`newsletter:${email}`, JSON.stringify(record), { metadata: { source } });
+  } catch {
+    return apiError('newsletter_unavailable', 'We could not save your email right now.', 503, 'Try again later.', {}, noStore);
+  }
+
+  return json({ ok: true, subscribed: true }, 200, noStore);
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -2250,6 +2309,10 @@ export default {
 
     if (apiPath === '/v1/health') {
       return json({ ok: true, service: 'vcard-qr-generator-api', version: API_VERSION });
+    }
+
+    if (apiPath === '/v1/newsletter') {
+      return handleNewsletterSignup(request, env);
     }
 
     if (apiPath === '/v1/product') {

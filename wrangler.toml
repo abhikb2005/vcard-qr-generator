@@ -44,6 +44,12 @@ routes = [
   { pattern = "www.vcardqrcodegenerator.com/.well-known/*", zone_name = "vcardqrcodegenerator.com" }
 ]
 
+# Newsletter signup storage (newsletter:<email> keys).
+# Reuses the account KV namespace that the F5Bot worker also binds.
+[[kv_namespaces]]
+binding = "SUBSCRIBERS_KV"
+id = "635f63196e834de9a4047d09eadffbbb"
+
 # [[d1_databases]]
 # binding = "DB"
 # database_name = "vcard_qr_generator"
