@@ -1,0 +1,4 @@
+# Project-scoped Codex MCP config. Codex reads this in trusted projects.
+# Sign in once from an Orca terminal with: codex mcp login openseo
+[mcp_servers.openseo]
+url = "https://app.openseo.so/mcp"
