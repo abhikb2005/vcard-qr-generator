@@ -11,6 +11,10 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 FONT_DIR = Path(os.environ.get("FONT_DIR", "/tmp/fonts"))
 
+SITE = "vcardqrcodegenerator.com"
+SITE_URL = "https://www.vcardqrcodegenerator.com/"
+CHECKLIST_URL = "https://www.vcardqrcodegenerator.com/qr-code-print-checklist.html"
+
 # Palette (matches the site's indigo / slate look)
 INK = (15, 23, 42)
 SLATE = (71, 85, 105)
