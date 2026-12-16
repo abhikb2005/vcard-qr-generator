@@ -1,0 +1,408 @@
+[
+  {
+    "day": 1,
+    "platform": "Pinterest",
+    "file": "day-01-pinterest.png",
+    "width": 1000,
+    "height": 1500,
+    "tip": 1,
+    "title": "Save your contact in one scan.",
+    "slides": [
+      "day-01-pinterest.png"
+    ]
+  },
+  {
+    "day": 2,
+    "platform": "Instagram",
+    "file": "day-02-instagram-01.png",
+    "width": 1080,
+    "height": 1350,
+    "tip": 1,
+    "title": "Your card goes in a drawer. Unless it has this.",
+    "slides": [
+      "day-02-instagram-01.png",
+      "day-02-instagram-02.png",
+      "day-02-instagram-03.png",
+      "day-02-instagram-04.png",
+      "day-02-instagram-05.png"
+    ],
+    "slide_count": 5
+  },
+  {
+    "day": 3,
+    "platform": "LinkedIn",
+    "file": "day-03-linkedin.png",
+    "width": 1200,
+    "height": 1200,
+    "tip": 1,
+    "title": "A simple fix for the back of your card.",
+    "slides": [
+      "day-03-linkedin.png"
+    ]
+  },
+  {
+    "day": 4,
+    "platform": "Pinterest",
+    "file": "day-04-pinterest.png",
+    "width": 1000,
+    "height": 1500,
+    "tip": 2,
+    "title": "One QR code. Five places.",
+    "slides": [
+      "day-04-pinterest.png"
+    ]
+  },
+  {
+    "day": 5,
+    "platform": "Instagram",
+    "file": "day-05-instagram-01.png",
+    "width": 1080,
+    "height": 1350,
+    "tip": 2,
+    "title": "Stop making a new QR code for every flyer.",
+    "slides": [
+      "day-05-instagram-01.png",
+      "day-05-instagram-02.png",
+      "day-05-instagram-03.png",
+      "day-05-instagram-04.png"
+    ],
+    "slide_count": 4
+  },
+  {
+    "day": 6,
+    "platform": "LinkedIn",
+    "file": "day-06-linkedin.png",
+    "width": 1200,
+    "height": 1200,
+    "tip": 2,
+    "title": "Stop making a new QR code for every flyer.",
+    "slides": [
+      "day-06-linkedin.png"
+    ]
+  },
+  {
+    "day": 7,
+    "platform": "Pinterest",
+    "file": "day-07-pinterest.png",
+    "width": 1000,
+    "height": 1500,
+    "tip": 3,
+    "title": "3 mistakes that cost you scans.",
+    "slides": [
+      "day-07-pinterest.png"
+    ]
+  },
+  {
+    "day": 8,
+    "platform": "Instagram",
+    "file": "day-08-instagram-01.png",
+    "width": 1080,
+    "height": 1350,
+    "tip": 3,
+    "title": "3 reasons no one scans your QR code.",
+    "slides": [
+      "day-08-instagram-01.png",
+      "day-08-instagram-02.png",
+      "day-08-instagram-03.png",
+      "day-08-instagram-04.png",
+      "day-08-instagram-05.png"
+    ],
+    "slide_count": 5
+  },
+  {
+    "day": 9,
+    "platform": "LinkedIn",
+    "file": "day-09-linkedin.png",
+    "width": 1200,
+    "height": 1200,
+    "tip": 3,
+    "title": "3 reasons no one scans your QR code.",
+    "slides": [
+      "day-09-linkedin.png"
+    ]
+  },
+  {
+    "day": 10,
+    "platform": "Pinterest",
+    "file": "day-10-pinterest.png",
+    "width": 1000,
+    "height": 1500,
+    "tip": 4,
+    "title": "Your shop window can take bookings.",
+    "slides": [
+      "day-10-pinterest.png"
+    ]
+  },
+  {
+    "day": 11,
+    "platform": "Instagram",
+    "file": "day-11-instagram-01.png",
+    "width": 1080,
+    "height": 1350,
+    "tip": 4,
+    "title": "Your shop is closed. Your window is still working.",
+    "slides": [
+      "day-11-instagram-01.png",
+      "day-11-instagram-02.png",
+      "day-11-instagram-03.png",
+      "day-11-instagram-04.png",
+      "day-11-instagram-05.png"
+    ],
+    "slide_count": 5
+  },
+  {
+    "day": 12,
+    "platform": "LinkedIn",
+    "file": "day-12-linkedin.png",
+    "width": 1200,
+    "height": 1200,
+    "tip": 4,
+    "title": "Your shop is closed. Your window can still take bookings.",
+    "slides": [
+      "day-12-linkedin.png"
+    ]
+  },
+  {
+    "day": 13,
+    "platform": "Pinterest",
+    "file": "day-13-pinterest.png",
+    "width": 1000,
+    "height": 1500,
+    "tip": 5,
+    "title": "Collect leads after you pack up.",
+    "slides": [
+      "day-13-pinterest.png"
+    ]
+  },
+  {
+    "day": 14,
+    "platform": "Instagram",
+    "file": "day-14-instagram-01.png",
+    "width": 1080,
+    "height": 1350,
+    "tip": 5,
+    "title": "Do not go home with a pile of paper.",
+    "slides": [
+      "day-14-instagram-01.png",
+      "day-14-instagram-02.png",
+      "day-14-instagram-03.png",
+      "day-14-instagram-04.png"
+    ],
+    "slide_count": 4
+  },
+  {
+    "day": 15,
+    "platform": "LinkedIn",
+    "file": "day-15-linkedin.png",
+    "width": 1200,
+    "height": 1200,
+    "tip": 5,
+    "title": "A hundred conversations. A pile of paper.",
+    "slides": [
+      "day-15-linkedin.png"
+    ]
+  },
+  {
+    "day": 16,
+    "platform": "Pinterest",
+    "file": "day-16-pinterest.png",
+    "width": 1000,
+    "height": 1500,
+    "tip": 6,
+    "title": "The 3-second QR code test.",
+    "slides": [
+      "day-16-pinterest.png"
+    ]
+  },
+  {
+    "day": 17,
+    "platform": "Instagram",
+    "file": "day-17-instagram-01.png",
+    "width": 1080,
+    "height": 1350,
+    "tip": 6,
+    "title": "The 3-second test for every printed QR code.",
+    "slides": [
+      "day-17-instagram-01.png",
+      "day-17-instagram-02.png",
+      "day-17-instagram-03.png",
+      "day-17-instagram-04.png"
+    ],
+    "slide_count": 4
+  },
+  {
+    "day": 18,
+    "platform": "LinkedIn",
+    "file": "day-18-linkedin.png",
+    "width": 1200,
+    "height": 1200,
+    "tip": 6,
+    "title": "The 3-second test before you print.",
+    "slides": [
+      "day-18-linkedin.png"
+    ]
+  },
+  {
+    "day": 19,
+    "platform": "Pinterest",
+    "file": "day-19-pinterest.png",
+    "width": 1000,
+    "height": 1500,
+    "tip": 7,
+    "title": "Ask for reviews at the happy moment.",
+    "slides": [
+      "day-19-pinterest.png"
+    ]
+  },
+  {
+    "day": 20,
+    "platform": "Instagram",
+    "file": "day-20-instagram-01.png",
+    "width": 1080,
+    "height": 1350,
+    "tip": 7,
+    "title": "Ask for reviews at the happy moment.",
+    "slides": [
+      "day-20-instagram-01.png",
+      "day-20-instagram-02.png",
+      "day-20-instagram-03.png",
+      "day-20-instagram-04.png",
+      "day-20-instagram-05.png"
+    ],
+    "slide_count": 5
+  },
+  {
+    "day": 21,
+    "platform": "LinkedIn",
+    "file": "day-21-linkedin.png",
+    "width": 1200,
+    "height": 1200,
+    "tip": 7,
+    "title": "Ask for reviews when customers are happiest.",
+    "slides": [
+      "day-21-linkedin.png"
+    ]
+  },
+  {
+    "day": 22,
+    "platform": "Pinterest",
+    "file": "day-22-pinterest.png",
+    "width": 1000,
+    "height": 1500,
+    "tip": 8,
+    "title": "Which QR code wins?",
+    "slides": [
+      "day-22-pinterest.png"
+    ]
+  },
+  {
+    "day": 23,
+    "platform": "Instagram",
+    "file": "day-23-instagram-01.png",
+    "width": 1080,
+    "height": 1350,
+    "tip": 8,
+    "title": "Which QR code wins?",
+    "slides": [
+      "day-23-instagram-01.png",
+      "day-23-instagram-02.png",
+      "day-23-instagram-03.png",
+      "day-23-instagram-04.png"
+    ],
+    "slide_count": 4
+  },
+  {
+    "day": 24,
+    "platform": "LinkedIn",
+    "file": "day-24-linkedin.png",
+    "width": 1200,
+    "height": 1200,
+    "tip": 8,
+    "title": "A scan is not a sale. Track what happens next.",
+    "slides": [
+      "day-24-linkedin.png"
+    ]
+  },
+  {
+    "day": 25,
+    "platform": "Pinterest",
+    "file": "day-25-pinterest.png",
+    "width": 1000,
+    "height": 1500,
+    "tip": 9,
+    "title": "4 QR code ideas for local shops.",
+    "slides": [
+      "day-25-pinterest.png"
+    ]
+  },
+  {
+    "day": 26,
+    "platform": "Instagram",
+    "file": "day-26-instagram-01.png",
+    "width": 1080,
+    "height": 1350,
+    "tip": 9,
+    "title": "4 QR code ideas for local shops.",
+    "slides": [
+      "day-26-instagram-01.png",
+      "day-26-instagram-02.png",
+      "day-26-instagram-03.png",
+      "day-26-instagram-04.png",
+      "day-26-instagram-05.png"
+    ],
+    "slide_count": 5
+  },
+  {
+    "day": 27,
+    "platform": "LinkedIn",
+    "file": "day-27-linkedin.png",
+    "width": 1200,
+    "height": 1200,
+    "tip": 9,
+    "title": "Copy one idea this week.",
+    "slides": [
+      "day-27-linkedin.png"
+    ]
+  },
+  {
+    "day": 28,
+    "platform": "Pinterest",
+    "file": "day-28-pinterest.png",
+    "width": 1000,
+    "height": 1500,
+    "tip": 10,
+    "title": "QR code or tap card? Use both.",
+    "slides": [
+      "day-28-pinterest.png"
+    ]
+  },
+  {
+    "day": 29,
+    "platform": "Instagram",
+    "file": "day-29-instagram-01.png",
+    "width": 1080,
+    "height": 1350,
+    "tip": 10,
+    "title": "QR code or tap card? You may not need to pick one.",
+    "slides": [
+      "day-29-instagram-01.png",
+      "day-29-instagram-02.png",
+      "day-29-instagram-03.png",
+      "day-29-instagram-04.png",
+      "day-29-instagram-05.png"
+    ],
+    "slide_count": 5
+  },
+  {
+    "day": 30,
+    "platform": "LinkedIn",
+    "file": "day-30-linkedin.png",
+    "width": 1200,
+    "height": 1200,
+    "tip": 10,
+    "title": "Use both. If one fails, the other works.",
+    "slides": [
+      "day-30-linkedin.png"
+    ]
+  }
+]
