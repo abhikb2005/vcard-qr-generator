@@ -1,0 +1,68 @@
+name: Schedule Scan & Grow posts
+
+on:
+  workflow_dispatch:
+    inputs:
+      start_date:
+        description: "First day in YYYY-MM-DD (must be a Monday). Leave empty for next Monday."
+        required: false
+        default: ""
+      time:
+        description: "Local posting time in HH:MM (24-hour)."
+        required: false
+        default: "09:00"
+      timezone:
+        description: "IANA timezone for the date and time (for example Asia/Kolkata or UTC)."
+        required: false
+        default: "UTC"
+      apply:
+        description: "Type APPLY to schedule in Buffer. Leave as dry-run to preview only."
+        required: false
+        default: "dry-run"
+      limit:
+        description: "Maximum posts to create when applying. Use 0 for all 30."
+        required: false
+        default: "0"
+
+permissions:
+  contents: read
+
+jobs:
+  schedule:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Preview or schedule posts
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_ORG_ID: ${{ secrets.BUFFER_ORG_ID }}
+          BUFFER_CHANNEL_PINTEREST: ${{ secrets.BUFFER_CHANNEL_PINTEREST }}
+          BUFFER_CHANNEL_INSTAGRAM: ${{ secrets.BUFFER_CHANNEL_INSTAGRAM }}
+          BUFFER_CHANNEL_LINKEDIN: ${{ secrets.BUFFER_CHANNEL_LINKEDIN }}
+          BUFFER_PINTEREST_BOARD: ${{ secrets.BUFFER_PINTEREST_BOARD }}
+          START_DATE: ${{ inputs.start_date }}
+          POST_TIME: ${{ inputs.time }}
+          POST_TIMEZONE: ${{ inputs.timezone }}
+          APPLY_MODE: ${{ inputs.apply }}
+          POST_LIMIT: ${{ inputs.limit }}
+        run: |
+          args=(
+            --time "$POST_TIME"
+            --timezone "$POST_TIMEZONE"
+            --limit "$POST_LIMIT"
+            --write-csv /tmp/scan-and-grow-plan.csv
+          )
+          if [ -n "$START_DATE" ]; then
+            args+=(--start-date "$START_DATE")
+          fi
+          if [ "$APPLY_MODE" = "APPLY" ]; then
+            args+=(--apply)
+          fi
+          python scripts/social/schedule_scan_grow.py "${args[@]}"
