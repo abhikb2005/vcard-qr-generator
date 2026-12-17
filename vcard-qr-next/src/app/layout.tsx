@@ -59,6 +59,50 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@graph": [
+                {
+                  "@type": "Organization",
+                  "name": "vCard QR Code Generator",
+                  "url": "https://vcardqrcodegenerator.com",
+                  "description":
+                    "Free, privacy-first vCard QR code generator. Create static vCard 3.0 QR codes in your browser with no signup and no data collection.",
+                  "sameAs": [
+                    "https://www.uneed.best/tool/vcard-qr-code-generator",
+                    "https://nicklaunches.com/products/vcard-qr-code-generator/"
+                  ]
+                },
+                {
+                  "@type": "SoftwareApplication",
+                  "name": "vCard QR Code Generator",
+                  "applicationCategory": "UtilitiesApplication",
+                  "operatingSystem": "Web",
+                  "url": "https://vcardqrcodegenerator.com",
+                  "description":
+                    "Free static vCard QR code generator with client-side privacy, CSV bulk generation, and optional one-time logo customization.",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "name": "Free static vCard QR generator",
+                      "price": "0",
+                      "priceCurrency": "USD"
+                    },
+                    {
+                      "@type": "Offer",
+                      "name": "One-time logo customization",
+                      "price": "4.99",
+                      "priceCurrency": "USD"
+                    }
+                  ]
+                }
+              ]
+            }),
+          }}
+        />
         {children}
       </body>
     </html>
