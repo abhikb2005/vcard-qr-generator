@@ -47,6 +47,8 @@ To avoid conflicts, each area of the codebase has a designated owner.
 
 ## Planned Work
 
+- 2026-12-22 Codex: Add tracked event links in three contact guides on codex/event-guide-links in the event-guide-links worktree. Cleanup after merge and live checks.
+
 - 2026-11-14 Codex: publish the existing product MCP to the official registry from the public-discovery worktree. Scope: registry manifest, manually dispatched publishing workflow, and marketplace submission notes. Retain until publication is verified.
 
 - Codex: restore Worker publishing in the existing public-discovery worktree and verify the bulk ZIP flow with synthetic contacts. Leave live payment credentials and checkout configuration unchanged. Retain until verification.
@@ -165,6 +167,8 @@ Required evidence block in your DONE message:
 I am moving to a feature branch now. I will pause the SEO Autopilot first as requested.
 
 ## 📝 Work Log
+
+| 2026-12-22 | Codex | Linked badge sections to the event landing page with clicked_dynamic_qr_cta and event_organiser location. | Phone contact, contact QR and vCard generator guides |
 
 | 2026-11-13 | Codex | Continued the dynamic QR funnel from PR #29. Added consent-gated callback attribution across tabs and matched Dodo checkout references on subscription-only returns so GA4 uses the actual verified charge. Added regressions; real provider and GA4 journey remains pending. | Signup, dashboard, checkout, analytics tests/docs |
 | 2026-11-13 | Codex | Added measured dynamic-QR links from two event guides, updated links to unavailable comparison pages, and provided relevant static redirects for three confirmed 404s. | two event guides, developer and business-card guides, three legacy paths |

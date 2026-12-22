@@ -202,6 +202,7 @@
         <li><strong>Business cards</strong> — Print on the back of your card so contacts can scan and save your info instantly</li>
         <li><strong>Email signatures</strong> — Add to your email footer for easy contact saving</li>
         <li><strong>Conference badges</strong> — Display prominently for quick networking at events</li>
+        <li>Running a recurring meetup? Put an <a href="/dynamic-qr-code-generator.html" data-cta-location="event_organiser" class="text-indigo-600 underline">editable registration QR code</a> on the welcome sign and point it to the next meetup when registration opens.</li>
         <li><strong>Presentation slides</strong> — Include on your final slide so attendees can connect with you</li>
         <li><strong>LinkedIn profile</strong> — Add to your banner image for profile visitors</li>
         <li><strong>Office signage</strong> — Post near your desk or on meeting room doors</li>
@@ -344,7 +345,7 @@
         destination_url: 'https://app.vcardqrcodegenerator.com/login'
       });
     };
-    document.querySelectorAll('a[href*="app.vcardqrcodegenerator.com"]').forEach(function(link) {
+    document.querySelectorAll('a[href*="app.vcardqrcodegenerator.com"], a[href="/dynamic-qr-code-generator.html"]').forEach(function(link) {
       if ((link.getAttribute('onclick') || '').indexOf('trackDynamicCta') !== -1) return;
       link.addEventListener('click', function() {
         gtag('event', 'clicked_dynamic_qr_cta', {
