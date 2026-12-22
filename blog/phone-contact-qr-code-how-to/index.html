@@ -236,6 +236,7 @@
         <li><strong>Email signatures</strong> — Let recipients save your contact with one click</li>
         <li><strong>Presentations</strong> — Add to your closing slide for easy follow-up</li>
         <li><strong>Conference badges</strong> — Wear your QR code for hands-free networking</li>
+        <li>Printing badges for the whole conference? Add a separate <a href="/dynamic-qr-code-generator.html" data-cta-location="event_organiser" class="text-indigo-600 underline">editable agenda QR code</a> so you can update session links after printing.</li>
         <li><strong>Retail signage</strong> — Let customers save your store's phone number</li>
         <li><strong>Vehicle wraps</strong> — Passers-by can save your business contact</li>
         <li><strong>Product packaging</strong> — Include support contact for customers</li>
@@ -352,7 +353,7 @@
         destination_url: 'https://app.vcardqrcodegenerator.com/login'
       });
     };
-    document.querySelectorAll('a[href*="app.vcardqrcodegenerator.com"]').forEach(function(link) {
+    document.querySelectorAll('a[href*="app.vcardqrcodegenerator.com"], a[href="/dynamic-qr-code-generator.html"]').forEach(function(link) {
       if ((link.getAttribute('onclick') || '').indexOf('trackDynamicCta') !== -1) return;
       link.addEventListener('click', function() {
         gtag('event', 'clicked_dynamic_qr_cta', {

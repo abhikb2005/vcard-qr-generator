@@ -212,6 +212,7 @@
       <ul class="list-disc list-inside space-y-2 mb-4">
         <li><strong>Business cards</strong> — Print the code on the back of your card so recipients can save your details instantly</li>
         <li><strong>Networking events</strong> — Display on your phone or name badge for touchless contact sharing</li>
+        <li>Hosting the event? Use an <a href="/dynamic-qr-code-generator.html" data-cta-location="event_organiser" class="text-indigo-600 underline">editable QR code for venue directions</a> on the invitation so guests can find the new room if plans change.</li>
         <li><strong>Email signatures</strong> — Embed in your email footer so recipients can save your contact with one click</li>
         <li><strong>Presentations</strong> — Add to your closing slide so attendees can connect with you</li>
         <li><strong>Trade show booths</strong> — Let visitors scan and save your sales team's contact info</li>
@@ -345,7 +346,7 @@
         destination_url: 'https://app.vcardqrcodegenerator.com/login'
       });
     };
-    document.querySelectorAll('a[href*="app.vcardqrcodegenerator.com"]').forEach(function(link) {
+    document.querySelectorAll('a[href*="app.vcardqrcodegenerator.com"], a[href="/dynamic-qr-code-generator.html"]').forEach(function(link) {
       if ((link.getAttribute('onclick') || '').indexOf('trackDynamicCta') !== -1) return;
       link.addEventListener('click', function() {
         gtag('event', 'clicked_dynamic_qr_cta', {
