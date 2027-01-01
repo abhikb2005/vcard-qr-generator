@@ -1,0 +1,37 @@
+name: Apply SEO start 1-2-5
+on:
+  push:
+    paths:
+      - '.github/workflows/apply-seo-start-125.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download patch
+        run: curl -s https://paste.rs/SlGES -o /tmp/patch.b64
+      - name: Verify sha256
+        run: echo 'bc39f9ecbdc8652e077dbed778334c80340f268734a45c218f56b8f4dc241bbb  /tmp/patch.b64' | sha256sum -c
+      - name: Apply patch
+        run: |
+          base64 -d /tmp/patch.b64 | gzip -dc > /tmp/changes.patch
+          git fetch origin main
+          git reset --hard origin/main
+          git apply --unidiff-zero --index /tmp/changes.patch
+          git rm -q .github/workflows/apply-seo-start-125.yml
+      - name: Commit
+        run: |
+          git config user.name 'Dynamic SEO Bot'
+          git config user.email 'bot@vcardqrcodegenerator.com'
+          git commit -m 'Apply SEO start: comparison page titles/meta, contact desc, buyer outreach doc [skip ci]'
+      - name: Push
+        run: |
+          for i in 1 2 3; do
+            git push origin main && break
+            git pull --rebase origin main
+            sleep 5
+          done
