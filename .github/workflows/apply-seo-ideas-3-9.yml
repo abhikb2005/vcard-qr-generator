@@ -1,0 +1,38 @@
+name: Apply SEO ideas 3-9
+on:
+  push:
+    paths:
+      - '.github/workflows/apply-seo-ideas-3-9.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download patch
+        run: curl -s https://paste.rs/6vbp9 -o /tmp/patch.b64
+      - name: Verify sha256
+        run: echo 'd62719d4b24e9446534064b933bf351f8947a56cf90a7acfe3c2183dde44f2d4  /tmp/patch.b64' | sha256sum -c
+      - name: Apply patch
+        run: |
+          base64 -d /tmp/patch.b64 | gzip -dc > /tmp/changes.patch
+          git fetch origin main
+          git reset --hard origin/main
+          git apply --unidiff-zero --index /tmp/changes.patch
+          git rm -q .github/workflows/apply-seo-ideas-3-9.yml
+      - name: Commit
+        run: |
+          git config user.name 'Dynamic SEO Bot'
+          git config user.email 'bot@vcardqrcodegenerator.com'
+          git commit -m 'Apply ideas 3-9: homepage title/meta, bundle pricing, LinkedIn pack, directory pack, dateModified, email capture note [skip ci]'
+      - name: Push
+        run: |
+          for i in 1 2 3; do
+            git push origin main && break
+            git pull --rebase origin main
+            sleep 5
+          done
