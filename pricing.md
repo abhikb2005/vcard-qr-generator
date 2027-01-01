@@ -50,6 +50,20 @@ Guide: https://www.vcardqrcodegenerator.com/dynamic-qr-guide.html
 - Billing: monthly subscription. Cancel anytime from the dashboard; access lasts until the end of the paid period.
 - Checkout provider: Dodo Payments.
 
+## Bundles (raise order value)
+
+One-time and monthly combos that pair a logo or dynamic plan with a bulk batch. Offered at a small discount vs buying separately. Checkout still runs through Dodo Payments.
+
+- Starter Kit: Logo QR Code ($4.99) + Branded Starter Batch ($11.99) -> $14.99 (save $2.00).
+- Team Kit: Logo QR Code ($4.99) + Branded Growth Batch ($24.99) -> $27.99 (save $2.00).
+- Office Kit: Logo QR Code ($4.99) + Branded Enterprise Batch ($39.99) -> $42.99 (save $2.00).
+- Dynamic + Logo: Logo QR Code ($4.99) + 1 month Dynamic Starter ($5.00) -> $8.99 (save $1.00).
+
+Notes:
+- Bundles are optional. The individual products stay available at their normal prices.
+- Show the bundle offer on the logo QR page and the bulk QR page as an upsell.
+- Track bundle take-up separately from single-product sales.
+
 ## Notes
 
 - Static vCard QR generation is free and needs no account.
